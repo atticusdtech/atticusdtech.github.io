@@ -1,8 +1,20 @@
 {
- "updated": "2026-11-25T22:16-06:00",
+ "updated": "2026-12-01T05:05-06:00",
  "incidents": {
-  "date": "2026-11-23",
+  "date": "2026-11-30",
   "log": [
+   {
+    "headline": "Helped a staff member regain portal access",
+    "detail": "A staff member couldn't log in to a school portal, and the password reset wasn't working either. I worked through the problem with them until they could get back in.",
+    "date": "2026-11-30",
+    "problem": null
+   },
+   {
+    "headline": "Prepped a laptop for a new hire",
+    "detail": "I set up a laptop for a new staff member in the admissions department so it was ready to use when they started.",
+    "date": "2026-11-30",
+    "problem": null
+   },
    {
     "headline": "Stopped a laptop camera from auto-moving",
     "detail": "A teacher's video picture kept panning and zooming even though the video app's setting was off. The cause was a system-level camera effect on their laptop, which the app setting doesn't control, so I turned it off and they confirmed the fix.",
@@ -37,18 +49,6 @@
     "headline": "Responded to a low black toner alert",
     "detail": "The print management system flagged two shared printers with black toner down to 2%, and I handled the alert. Resolution details weren't recorded in the ticket.",
     "date": "2026-11-20",
-    "problem": null
-   },
-   {
-    "headline": "Unblocked a rhyming website for a music class",
-    "detail": "A teacher asked for a rhyming dictionary site to be unblocked so students could use it for songwriting, and I reviewed the request and allowed access.",
-    "date": "2026-11-19",
-    "problem": null
-   },
-   {
-    "headline": "Swapped a student's broken Chromebook hinge",
-    "detail": "A student's Chromebook had a hinge that was coming fully off, so I issued a loaner while it was with IT. When the loaner came back in good condition, I gave the student a spare device to keep.",
-    "date": "2026-11-19",
     "problem": null
    }
   ]
@@ -345,6 +345,48 @@
    }
   },
   "incident:43319": {
+   "b": null
+  },
+  "incident:43317": {
+   "b": null
+  },
+  "incident:43329": {
+   "b": {
+    "headline": "Helped a staff member regain portal access",
+    "detail": "A staff member couldn't log in to a school portal, and the password reset wasn't working either. I worked through the problem with them until they could get back in."
+   }
+  },
+  "incident:43344": {
+   "b": {
+    "headline": "Prepped a laptop for a new hire",
+    "detail": "I set up a laptop for a new staff member in the admissions department so it was ready to use when they started."
+   }
+  },
+  "incident:43340": {
+   "b": null
+  },
+  "incident:43119": {
+   "b": null
+  },
+  "incident:43266": {
+   "b": null
+  },
+  "incident:43338": {
+   "b": null
+  },
+  "incident:43161": {
+   "b": null
+  },
+  "incident:43290": {
+   "b": null
+  },
+  "incident:43164": {
+   "b": null
+  },
+  "incident:43158": {
+   "b": null
+  },
+  "incident:43311": {
    "b": null
   }
  }
