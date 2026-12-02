@@ -1,224 +1,187 @@
 {
- "updated": "2026-12-02T15:22-06:00",
+ "updated": "2026-12-02T15:24-06:00",
  "incidents": {
-  "date": "2026-12-02",
   "days": 7,
   "count": 36,
   "log": [
    {
     "headline": "Processed a returned staff loaner laptop",
     "detail": "A loaner laptop was returned to its place and checked back in, so it's available for the next person who needs one.",
-    "date": "2026-12-02",
     "problem": null
    },
    {
     "headline": "Stopped a recurring Chrome update pop-up",
     "detail": "A teacher's laptop kept showing a Chrome update pop-up that wouldn't go away after clicking Quit and Update. I changed a setting remotely so the pop-up no longer appears, and Chrome continues to update itself in the background.",
-    "date": "2026-12-02",
     "problem": null
    },
    {
     "headline": "Logged a broken Chromebook for repair",
     "detail": "A user reported that their Chromebook was broken, and it was scheduled to be brought in the next day so it could be fixed.",
-    "date": "2026-12-02",
     "problem": null
    },
    {
     "headline": "Replaced low toner in a color printer",
     "detail": "A monitoring alert flagged a color printer's black toner at 2%, so I swapped in a new cartridge and confirmed it now reads full. I also checked the other toner levels while I was there, since the printer was already flagged.",
-    "date": "2026-12-02",
     "problem": null
    },
    {
     "headline": "Responded to a low-toner printer alert",
     "detail": "A print management alert flagged a color printer running low on black toner, and I handled the ticket to get it addressed.",
-    "date": "2026-12-02",
     "problem": null
    },
    {
     "headline": "Reset a teacher's student login password",
     "detail": "A teacher reported that a student's login wasn't working, so I reset the password and sent the new one back to them. The fix took one reply and no visit.",
-    "date": "2026-12-02",
     "problem": null
    },
    {
     "headline": "Replaced low yellow toner in color printer",
     "detail": "PaperCut flagged the yellow toner at 2%, so I swapped the cartridge and confirmed it reads full again. While checking, I found the cyan toner was also nearly empty without any alert, because the printer stops reporting a percentage at that point, so I'm setting up a monitor to catch that change.",
-    "date": "2026-12-02",
     "problem": null
    },
    {
     "headline": "Traced a stray message on hallway signage",
     "detail": "A 'non-commercial session' notice on a digital sign was coming from a remote-access tool that displays it only during active remote sessions. I checked the logs to confirm the sessions had ended, then explained the cause to the requester.",
-    "date": "2026-12-02",
     "problem": null
    },
    {
     "headline": "Cleared a remote-session notice from digital signage",
     "detail": "A remote-session notice was showing on a digital sign after a presentation fix, so I ended all active remote sessions, which should clear it from the display. I also noted that the message will reappear whenever I connect remotely.",
-    "date": "2026-12-02",
     "problem": null
    },
    {
     "headline": "Diagnosed a student's Chromebook charging fault",
     "detail": "A reported battery problem turned out to be a faulty charging port, so I repaired the device and managed the loaner swap until it was returned in good condition.",
-    "date": "2026-12-02",
     "problem": null
    },
    {
     "headline": "Set up a new teacher's account",
     "detail": "A new staff member couldn't sign in to the staff portal because their account wasn't active yet. I merged the request into their broader laptop and email setup, which we handled in person.",
-    "date": "2026-12-02",
     "problem": null
    },
    {
     "headline": "Looked into missing Google Classroom email alerts",
     "detail": "A teacher reported not getting Classroom emails for assignments and comments, even with notifications turned on. I merged the request into an existing related ticket so the work was tracked in one place.",
-    "date": "2026-12-02",
     "problem": null
    },
    {
     "headline": "Investigated missing Google Classroom email notifications",
     "detail": "A user reported not receiving Classroom notification emails even with notifications turned on. I merged the request into an existing ticket that covered the same issue so it could be handled in one place.",
-    "date": "2026-12-02",
     "problem": null
    },
    {
     "headline": "Tracked a student's Chromebook screen repair",
     "detail": "A teacher asked whether a student's repaired laptop was ready, so I confirmed it was still being fixed, kept the student on a loaner, and promised an update once the repair was done.",
-    "date": "2026-12-02",
     "problem": null
    },
    {
     "headline": "Clarified web access for a classroom site",
     "detail": "A request to unblock every game linked from a classroom site came in. I confirmed the approved site was already open and explained that the separate game sites it links to stay blocked, with a route for teachers to request specific ones.",
-    "date": "2026-12-01",
     "problem": null
    },
    {
     "headline": "Flagged low toner on a color printer",
     "detail": "A print-management alert showed the magenta toner on a basement color printer was nearly empty, so I logged it for replacement before it ran out.",
-    "date": "2026-12-01",
     "problem": null
    },
    {
     "headline": "Fixed a Gmail signature showing on replies",
     "detail": "A user's new email signature was only appearing on new messages, while replies and forwards kept the old one. I explained that Gmail keeps separate signature defaults and walked through setting the reply/forward signature to the new one.",
-    "date": "2026-12-01",
     "problem": null
    },
    {
     "headline": "Fixed a missing app on a student iPad",
     "detail": "A teacher reported that a requested learning app wasn't appearing on a student's iPad. The apps were set to wait for a manual install, so I changed that setting and both apps are now installed.",
-    "date": "2026-12-01",
     "problem": null
    },
    {
     "headline": "Confirmed Teachable Machine works for students",
     "detail": "Before a teacher's AI unit, I tested the site and Drive uploads from a student account, and both worked. I also let the teacher know that students will see a one-time Google sign-in prompt the first time they use Drive.",
-    "date": "2026-12-01",
     "problem": null
    },
    {
     "headline": "Tracked down a swapped loaner Chromebook",
     "detail": "A loaner Chromebook was swapped with another one, so I followed up to confirm the device was accounted for. It was returned, and the loan records were closed out.",
-    "date": "2026-12-01",
     "problem": null
    },
    {
     "headline": "Tracked a student's loaner Chromebook return",
     "detail": "I issued a loaner Chromebook while a student's device had a camera problem, then followed up until the loaner came back. The student's own Chromebook stayed with them, so no repair was needed on it.",
-    "date": "2026-12-01",
     "problem": null
    },
    {
     "headline": "Replaced a broken loaner Chromebook",
     "detail": "A student's Chromebook had a failed USB-C port and an unresponsive touch screen, so I swapped in a spare and collected the loaner when it was returned in good condition.",
-    "date": "2026-12-01",
     "problem": null
    },
    {
     "headline": "Swapped a broken loaner Chromebook",
     "detail": "A student's damaged Chromebook was replaced with a spare, and I checked the loaner back in when it was returned in good condition.",
-    "date": "2026-12-01",
     "problem": null
    },
    {
     "headline": "Fixed a student's Chromebook that wouldn't open Docs",
     "detail": "The loaner was stuck on an older ChromeOS version, so I swapped the student onto a different loaner that opens Google Docs without issues.",
-    "date": "2026-12-01",
     "problem": null
    },
    {
     "headline": "Fixed a shared art iPad's storage problem",
     "detail": "A student could not open Adobe Fresco because their account ran out of space on a shared art iPad, so I reset the device and set aside more storage for each student who signs in. Work saved to their Adobe cloud account was kept, and I'm watching for the same problem on the other art iPads.",
-    "date": "2026-12-01",
     "problem": null
    },
    {
     "headline": "Fixed a shared iPad's storage shortage",
     "detail": "Adobe Fresco wouldn't start a new drawing on one shared art iPad, because its small 32 GB storage was split across too many student accounts. I replaced it with a 64 GB iPad, re-enrolled it through our device management system, and documented the storage check for future troubleshooting.",
-    "date": "2026-12-01",
     "problem": null
    },
    {
     "headline": "Repaired a student's Chromebook and loaner swap",
     "detail": "A student's Chromebook wouldn't power on, so I issued a loaner while it was repaired, then checked the loaner back in once the original was fixed and returned.",
-    "date": "2026-12-01",
     "problem": null
    },
    {
     "headline": "Prepared a laptop for a new hire",
     "detail": "I set up a laptop for a new staff member and left it ready for pickup.",
-    "date": "2026-11-30",
     "problem": null
    },
    {
     "headline": "Diagnosed an offline printer for a staff member",
     "detail": "A staff member couldn't get a printer working on their laptop, so I checked the device and found the printer itself was offline. I pointed them to a working copier in the meantime while the printer is brought back online.",
-    "date": "2026-11-30",
     "problem": null
    },
    {
     "headline": "Helped a teacher get past a confusing portal login",
     "detail": "A teacher couldn't sign in to a school website, and the login kept rejecting the password. I walked her through trying her full email address as the username and checking her password through the account settings, with a plan to dig into the website login if that didn't work.",
-    "date": "2026-11-30",
     "problem": null
    },
    {
     "headline": "Fixed a repeating login prompt after upgrade",
     "detail": "I traced a sign-in loop on a teacher's laptop to an app naming conflict that broke the saved login, then applied a workaround and had them sign in again to rebuild it. I'm also tracking a permanent fix for the whole fleet.",
-    "date": "2026-11-30",
     "problem": null
    },
    {
     "headline": "Investigated login window loss after macOS upgrade",
     "detail": "I checked which upgraded Macs still had the Jamf Connect login window enabled, and I'm testing whether each major macOS upgrade resets it to Apple's default.",
-    "date": "2026-11-30",
     "problem": null
    },
    {
     "headline": "Fixed a student's Chromebook charging problem",
     "detail": "The charger kept cutting out and the laptop was slow to respond. I couldn't reproduce the fault, the battery tested healthy, and I returned the student's original Chromebook while they used a loaner.",
-    "date": "2026-11-30",
     "problem": null
    },
    {
     "headline": "Replaced a student's broken Chromebook",
     "detail": "A student's Chromebook wouldn't power on, so I issued a loaner while I repaired it. When the loaner came back in good condition, I swapped in a replacement device.",
-    "date": "2026-11-30",
     "problem": null
    },
    {
     "headline": "Traced a silent macOS upgrade failure",
     "detail": "A self-service macOS upgrade was failing on some staff Macs with no visible error, so I reproduced it on a test machine, found that the installer's password prompt was hidden and that older macOS versions were missing a required tool, and logged it as a problem to fix.",
-    "date": "2026-11-30",
     "problem": null
    },
    {
     "headline": "Upgraded a teacher's Mac to current macOS",
     "detail": "Self Service couldn't install the upgrade on their older macOS version, so I walked them through it from System Settings and confirmed the new version remotely.",
-    "date": "2026-11-30",
     "problem": null
    }
   ]
