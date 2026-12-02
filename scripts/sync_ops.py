@@ -214,7 +214,7 @@ def _incident_bullet(client, t):
     title = redact(t.get("name"))
     desc = redact(t.get("description_no_html") or t.get("description"))[:800]
     # my public replies carry what I actually did; private notes stay out
-    mine_ = [c for c in detail(t).get("comments") or []
+    mine_ = [c for c in sd_detail(t).get("comments") or []
              if (c.get("user") or {}).get("id") == MY_USER_ID and not c.get("is_private")]
     replies = " | ".join(redact(c.get("body")) for c in mine_[-2:])
     notes = (redact(t.get("resolution_description")) + " " + replies).strip()[:1500]
@@ -227,7 +227,7 @@ def _incident_bullet(client, t):
 _detail = {}
 
 
-def detail(t):
+def sd_detail(t):
     """Full incident record (audits, comments), fetched once per run."""
     if t["id"] not in _detail:
         _detail[t["id"]] = sd_get(f"incidents/{t['id']}.json", {"layout": "long"}).json()
@@ -242,7 +242,7 @@ def resolved_on(cache, t):
     key = f"resolved:{t['number']}"
     if key in cache:
         return datetime.fromisoformat(cache[key]).date()
-    rec = detail(t)
+    rec = sd_detail(t)
     hits = [a["created_at"] for a in rec.get("audits") or []
             if RESOLVED_RE.search((a.get("message") or "").replace("\u200b", ""))]
     if not hits:
