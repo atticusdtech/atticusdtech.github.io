@@ -1,55 +1,79 @@
 {
- "updated": "2026-12-02T15:15-06:00",
+ "updated": "2026-12-02T15:19-06:00",
  "incidents": {
   "date": "2026-12-02",
   "days": 7,
-  "count": 35,
+  "count": 36,
   "log": [
    {
-    "headline": "Fixed a recurring browser update pop-up",
-    "detail": "A teacher kept getting a Chrome update pop-up that wouldn't go away after clicking update, so I turned it off on her laptop since Chrome keeps itself updated.",
+    "headline": "Stopped a recurring Chrome update pop-up",
+    "detail": "A teacher's laptop kept showing a Chrome update pop-up that wouldn't go away after clicking Quit and Update. I changed a setting remotely so the pop-up no longer appears, and Chrome continues to update itself in the background.",
     "date": "2026-12-02",
     "problem": null
    },
    {
-    "headline": "Replaced a nearly empty printer toner",
-    "detail": "PaperCut flagged a color printer's black toner at 2%, so I swapped in a new cartridge and confirmed the printer reported it as full again.",
+    "headline": "Replaced low toner in a color printer",
+    "detail": "A monitoring alert flagged a color printer's black toner at 2%, so I swapped in a new cartridge and confirmed it now reads full. I also checked the other toner levels while I was there, since the printer was already flagged.",
     "date": "2026-12-02",
     "problem": null
    },
    {
-    "headline": "Looked into missing Google Classroom emails",
-    "detail": "A staff member reported they weren't getting Classroom notifications for assignments and teacher comments even with notifications turned on, so I investigated why the emails weren't arriving.",
+    "headline": "Reset a teacher's student login password",
+    "detail": "A teacher reported that a student's login wasn't working, so I reset the password and sent the new one back to them. The fix took one reply and no visit.",
     "date": "2026-12-02",
     "problem": null
    },
    {
-    "headline": "Fixed an email signature that wouldn't update",
-    "detail": "A staff member's new signature showed up on new emails but not on replies or forwards, so I checked the account's signature settings and made sure the new one applied to every message type.",
+    "headline": "Investigated missing Google Classroom email notifications",
+    "detail": "A user reported not receiving Classroom notification emails even with notifications turned on. I merged the request into an existing ticket that covered the same issue so it could be handled in one place.",
+    "date": "2026-12-02",
+    "problem": null
+   },
+   {
+    "headline": "Tracked a student's Chromebook screen repair",
+    "detail": "A teacher asked whether a student's repaired laptop was ready, so I confirmed it was still being fixed, kept the student on a loaner, and promised an update once the repair was done.",
+    "date": "2026-12-02",
+    "problem": null
+   },
+   {
+    "headline": "Flagged low toner on a color printer",
+    "detail": "A print-management alert showed the magenta toner on a basement color printer was nearly empty, so I logged it for replacement before it ran out.",
     "date": "2026-12-01",
     "problem": null
    },
    {
-    "headline": "Swapped a faulty loaner laptop",
-    "detail": "A loaner device was replaced with another one and the original was returned on December 1, 2026. I handled the swap without collecting the borrower's details, which I now know to ask for up front.",
+    "headline": "Fixed a Gmail signature showing on replies",
+    "detail": "A user's new email signature was only appearing on new messages, while replies and forwards kept the old one. I explained that Gmail keeps separate signature defaults and walked through setting the reply/forward signature to the new one.",
     "date": "2026-12-01",
     "problem": null
    },
    {
-    "headline": "Repaired a student Chromebook and returned loaner",
-    "detail": "A student's Chromebook would not turn on, so I issued a loaner while I repaired the original. I returned the repaired device to the student and got the loaner back in good condition.",
+    "headline": "Confirmed Teachable Machine works for students",
+    "detail": "Before a teacher's AI unit, I tested the site and Drive uploads from a student account, and both worked. I also let the teacher know that students will see a one-time Google sign-in prompt the first time they use Drive.",
     "date": "2026-12-01",
     "problem": null
    },
    {
-    "headline": "Prepped a laptop for a new hire",
-    "detail": "I set up a laptop for a new staff member in the admissions department so it was ready to use when they started.",
+    "headline": "Tracked down a swapped loaner Chromebook",
+    "detail": "A loaner Chromebook was swapped with another one, so I followed up to confirm the device was accounted for. It was returned, and the loan records were closed out.",
+    "date": "2026-12-01",
+    "problem": null
+   },
+   {
+    "headline": "Replaced a broken loaner Chromebook",
+    "detail": "A student's Chromebook had a failed USB-C port and an unresponsive touch screen, so I swapped in a spare and collected the loaner when it was returned in good condition.",
+    "date": "2026-12-01",
+    "problem": null
+   },
+   {
+    "headline": "Prepared a laptop for a new hire",
+    "detail": "I set up a laptop for a new staff member and left it ready for pickup.",
     "date": "2026-11-30",
     "problem": null
    },
    {
-    "headline": "Helped a staff member regain portal access",
-    "detail": "A staff member couldn't log in to a school portal, and the password reset wasn't working either. I worked through the problem with them until they could get back in.",
+    "headline": "Helped a teacher get past a confusing portal login",
+    "detail": "A teacher couldn't sign in to a school website, and the login kept rejecting the password. I walked her through trying her full email address as the username and checking her password through the account settings, with a plan to dig into the website login if that didn't work.",
     "date": "2026-11-30",
     "problem": null
    }
@@ -242,165 +266,6 @@
    "h": "356c8055e476",
    "t": "Mac inventory cleanup"
   },
-  "incident:43315": {
-   "b": null
-  },
-  "incident:43327": {
-   "b": null
-  },
-  "incident:43331": {
-   "b": {
-    "headline": "Stopped a laptop camera from auto-moving",
-    "detail": "A teacher's video picture kept panning and zooming even though the video app's setting was off. The cause was a system-level camera effect on their laptop, which the app setting doesn't control, so I turned it off and they confirmed the fix."
-   }
-  },
-  "incident:43196": {
-   "b": null
-  },
-  "incident:43181": {
-   "b": null
-  },
-  "incident:43180": {
-   "b": null
-  },
-  "incident:43143": {
-   "b": null
-  },
-  "incident:43206": {
-   "b": null
-  },
-  "incident:43312": {
-   "b": {
-    "headline": "Responded to a low black toner alert",
-    "detail": "The print management system flagged two shared printers with black toner down to 2%, and I handled the alert. Resolution details weren't recorded in the ticket."
-   }
-  },
-  "incident:43301": {
-   "b": null
-  },
-  "incident:43302": {
-   "b": null
-  },
-  "incident:43300": {
-   "b": null
-  },
-  "incident:43304": {
-   "b": null
-  },
-  "incident:43183": {
-   "b": null
-  },
-  "incident:43296": {
-   "b": {
-    "headline": "Unblocked a rhyming website for a music class",
-    "detail": "A teacher asked for a rhyming dictionary site to be unblocked so students could use it for songwriting, and I reviewed the request and allowed access."
-   }
-  },
-  "incident:43319": {
-   "b": null
-  },
-  "incident:43317": {
-   "b": null
-  },
-  "incident:43329": {
-   "b": {
-    "headline": "Helped a staff member regain portal access",
-    "detail": "A staff member couldn't log in to a school portal, and the password reset wasn't working either. I worked through the problem with them until they could get back in."
-   }
-  },
-  "incident:43344": {
-   "b": {
-    "headline": "Prepped a laptop for a new hire",
-    "detail": "I set up a laptop for a new staff member in the admissions department so it was ready to use when they started."
-   }
-  },
-  "incident:43340": {
-   "b": null
-  },
-  "incident:43119": {
-   "b": null
-  },
-  "incident:43266": {
-   "b": null
-  },
-  "incident:43338": {
-   "b": null
-  },
-  "incident:43161": {
-   "b": null
-  },
-  "incident:43290": {
-   "b": null
-  },
-  "incident:43164": {
-   "b": null
-  },
-  "incident:43158": {
-   "b": null
-  },
-  "incident:43311": {
-   "b": null
-  },
-  "incident:43184": {
-   "b": null
-  },
-  "incident:43278": {
-   "b": null
-  },
-  "incident:43353": {
-   "b": {
-    "headline": "Fixed a recurring browser update pop-up",
-    "detail": "A teacher kept getting a Chrome update pop-up that wouldn't go away after clicking update, so I turned it off on her laptop since Chrome keeps itself updated."
-   }
-  },
-  "incident:43365": {
-   "b": null
-  },
-  "incident:43281": {
-   "b": {
-    "headline": "Swapped a faulty loaner laptop",
-    "detail": "A loaner device was replaced with another one and the original was returned on December 1, 2026. I handled the swap without collecting the borrower's details, which I now know to ask for up front."
-   }
-  },
-  "incident:43244": {
-   "b": null
-  },
-  "incident:43248": {
-   "b": null
-  },
-  "incident:43279": {
-   "b": null
-  },
-  "incident:43362": {
-   "b": null
-  },
-  "incident:43359": {
-   "b": null
-  },
-  "incident:43360": {
-   "b": null
-  },
-  "incident:42994": {
-   "b": null
-  },
-  "incident:43354": {
-   "b": {
-    "headline": "Fixed an email signature that wouldn't update",
-    "detail": "A staff member's new signature showed up on new emails but not on replies or forwards, so I checked the account's signature settings and made sure the new one applied to every message type."
-   }
-  },
-  "incident:43228": {
-   "b": {
-    "headline": "Repaired a student Chromebook and returned loaner",
-    "detail": "A student's Chromebook would not turn on, so I issued a loaner while I repaired the original. I returned the repaired device to the student and got the loaner back in good condition."
-   }
-  },
-  "incident:43352": {
-   "b": null
-  },
-  "incident:43154": {
-   "b": null
-  },
   "change:16": {
    "h": "e4f82f169be5",
    "t": "Move student loaner Chromebooks to new OU"
@@ -521,40 +386,149 @@
   "resolved:43266": "2026-11-30",
   "resolved:43161": "2026-11-30",
   "resolved:43290": "2026-11-30",
-  "incident:43031": {
+  "resolved:43369": "2026-12-02",
+  "inc:43369": {
+   "b": null
+  },
+  "inc:43353": {
    "b": {
-    "headline": "Replaced a nearly empty printer toner",
-    "detail": "PaperCut flagged a color printer's black toner at 2%, so I swapped in a new cartridge and confirmed the printer reported it as full again."
+    "headline": "Stopped a recurring Chrome update pop-up",
+    "detail": "A teacher's laptop kept showing a Chrome update pop-up that wouldn't go away after clicking Quit and Update. I changed a setting remotely so the pop-up no longer appears, and Chrome continues to update itself in the background."
    }
   },
-  "incident:43022": {
+  "inc:43278": {
    "b": null
   },
-  "incident:42972": {
-   "b": null
-  },
-  "incident:42970": {
-   "b": null
-  },
-  "incident:42828": {
-   "b": null
-  },
-  "incident:42791": {
-   "b": null
-  },
-  "incident:43234": {
-   "b": null
-  },
-  "incident:43195": {
-   "b": null
-  },
-  "incident:43194": {
+  "inc:43031": {
    "b": {
-    "headline": "Looked into missing Google Classroom emails",
-    "detail": "A staff member reported they weren't getting Classroom notifications for assignments and teacher comments even with notifications turned on, so I investigated why the emails weren't arriving."
+    "headline": "Replaced low toner in a color printer",
+    "detail": "A monitoring alert flagged a color printer's black toner at 2%, so I swapped in a new cartridge and confirmed it now reads full. I also checked the other toner levels while I was there, since the printer was already flagged."
    }
   },
-  "incident:43144": {
+  "inc:43022": {
+   "b": null
+  },
+  "inc:42972": {
+   "b": {
+    "headline": "Reset a teacher's student login password",
+    "detail": "A teacher reported that a student's login wasn't working, so I reset the password and sent the new one back to them. The fix took one reply and no visit."
+   }
+  },
+  "inc:42970": {
+   "b": null
+  },
+  "inc:42828": {
+   "b": null
+  },
+  "inc:42791": {
+   "b": null
+  },
+  "inc:43184": {
+   "b": null
+  },
+  "inc:43234": {
+   "b": null
+  },
+  "inc:43195": {
+   "b": null
+  },
+  "inc:43194": {
+   "b": {
+    "headline": "Investigated missing Google Classroom email notifications",
+    "detail": "A user reported not receiving Classroom notification emails even with notifications turned on. I merged the request into an existing ticket that covered the same issue so it could be handled in one place."
+   }
+  },
+  "inc:43144": {
+   "b": {
+    "headline": "Tracked a student's Chromebook screen repair",
+    "detail": "A teacher asked whether a student's repaired laptop was ready, so I confirmed it was still being fixed, kept the student on a loaner, and promised an update once the repair was done."
+   }
+  },
+  "inc:43365": {
+   "b": null
+  },
+  "inc:43362": {
+   "b": {
+    "headline": "Flagged low toner on a color printer",
+    "detail": "A print-management alert showed the magenta toner on a basement color printer was nearly empty, so I logged it for replacement before it ran out."
+   }
+  },
+  "inc:43354": {
+   "b": {
+    "headline": "Fixed a Gmail signature showing on replies",
+    "detail": "A user's new email signature was only appearing on new messages, while replies and forwards kept the old one. I explained that Gmail keeps separate signature defaults and walked through setting the reply/forward signature to the new one."
+   }
+  },
+  "inc:43352": {
+   "b": null
+  },
+  "inc:43338": {
+   "b": {
+    "headline": "Confirmed Teachable Machine works for students",
+    "detail": "Before a teacher's AI unit, I tested the site and Drive uploads from a student account, and both worked. I also let the teacher know that students will see a one-time Google sign-in prompt the first time they use Drive."
+   }
+  },
+  "inc:43281": {
+   "b": {
+    "headline": "Tracked down a swapped loaner Chromebook",
+    "detail": "A loaner Chromebook was swapped with another one, so I followed up to confirm the device was accounted for. It was returned, and the loan records were closed out."
+   }
+  },
+  "inc:43244": {
+   "b": null
+  },
+  "inc:43248": {
+   "b": {
+    "headline": "Replaced a broken loaner Chromebook",
+    "detail": "A student's Chromebook had a failed USB-C port and an unresponsive touch screen, so I swapped in a spare and collected the loaner when it was returned in good condition."
+   }
+  },
+  "inc:43279": {
+   "b": null
+  },
+  "inc:43359": {
+   "b": null
+  },
+  "inc:43360": {
+   "b": null
+  },
+  "inc:42994": {
+   "b": null
+  },
+  "inc:43228": {
+   "b": null
+  },
+  "inc:43344": {
+   "b": {
+    "headline": "Prepared a laptop for a new hire",
+    "detail": "I set up a laptop for a new staff member and left it ready for pickup."
+   }
+  },
+  "inc:43340": {
+   "b": null
+  },
+  "inc:43329": {
+   "b": {
+    "headline": "Helped a teacher get past a confusing portal login",
+    "detail": "A teacher couldn't sign in to a school website, and the login kept rejecting the password. I walked her through trying her full email address as the username and checking her password through the account settings, with a plan to dig into the website login if that didn't work."
+   }
+  },
+  "inc:43311": {
+   "b": null
+  },
+  "inc:43317": {
+   "b": null
+  },
+  "inc:43119": {
+   "b": null
+  },
+  "inc:43266": {
+   "b": null
+  },
+  "inc:43161": {
+   "b": null
+  },
+  "inc:43290": {
    "b": null
   }
  }
