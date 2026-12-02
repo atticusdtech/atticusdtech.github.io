@@ -35,6 +35,7 @@ MY_USER_ID = 15057749   # my user record (solution author)
 MODEL = "claude-haiku-5-5"
 MAX_ITEMS = 5
 DONE_WINDOW = 14   # days a resolved problem or completed change stays up
+INC_WINDOW = 7     # days of resolved incidents shown
 OPS_PATH = os.path.join(os.path.dirname(__file__), "..", "data", "ops.json")
 
 # --- redaction, applied before anything leaves this machine for Claude ---
@@ -217,9 +218,34 @@ def _incident_bullet(client, t):
     return {"headline": head, "detail": detail} if head and detail else None
 
 
+RESOLVED_RE = re.compile(r"'State' changed from '[^']*' to 'Resolved'")
+
+
+def resolved_on(cache, t):
+    """Date the incident was last moved to Resolved, from its audit trail (cached)."""
+    key = f"resolved:{t['number']}"
+    if key in cache:
+        return datetime.fromisoformat(cache[key]).date()
+    rec = sd_get(f"incidents/{t['id']}.json", {"layout": "long"}).json()
+    hits = [a["created_at"] for a in rec.get("audits") or []
+            if RESOLVED_RE.search((a.get("message") or "").replace("\u200b", ""))]
+    if not hits:
+        return local(t["updated_at"]).date()
+    d = max(local(h) for h in hits).date()
+    cache[key] = d.isoformat()
+    return d
+
+
 def fetch():
-    incidents = sd_all("incidents.json", {"assigned_to[]": MY_GROUP_ID, "state[]": "Resolved",
-                                          "sort_by": "updated_at", "sort_order": "DESC"}, max_pages=1)
+    # updated_at is always >= the resolve time, so anything resolved in the window
+    # was also updated in it; the real resolve date comes from the audit trail.
+    cutoff = (datetime.now(SCHOOL_TZ) - timedelta(days=INC_WINDOW + 1)).date()
+    incidents = [
+        t for st in ("Resolved", "Closed")
+        for t in sd_all("incidents.json", {"assigned_to[]": MY_GROUP_ID, "state[]": st,
+                                           "sort_by": "updated_at", "sort_order": "DESC"}, max_pages=3)
+        if t.get("updated_at") and local(t["updated_at"]).date() >= cutoff
+    ]
     problems = [p for p in sd_all("problems.json") if mine(p)]
     changes = [c for c in sd_all("changes.json") if mine(c)]
     releases = [r for r in sd_all("releases.json") if mine(r)]
@@ -249,13 +275,12 @@ def build(client, cache, now, incidents, problems, changes, releases, solutions)
         for i in ids(r, "changes"):
             release_of.setdefault(i, []).append(pid[r["id"]])
 
-    # incidents: newest resolved first, up to 4 bullets from the last 3 days with any
-    inc = [(local(t["updated_at"]).date(), t) for t in incidents if t.get("updated_at")]
-    days = sorted({d for d, _ in inc}, reverse=True)[:5]
+    # incidents: everything resolved in the last INC_WINDOW days, newest first
+    inc_cut = now.date() - timedelta(days=INC_WINDOW)
+    inc = sorted(((resolved_on(cache, t), t) for t in incidents), key=lambda x: x[0], reverse=True)
+    inc = [(d, t) for d, t in inc if d > inc_cut]
     log, last_day = [], None
     for d, t in inc:
-        if d not in days or len(log) >= 8:
-            continue
         b = incident_bullet(client, cache, t)
         if b:
             pr = t.get("problem") or t.get("problems") or []
@@ -312,9 +337,14 @@ def build(client, cache, now, incidents, problems, changes, releases, solutions)
         if title:
             out_s.append({"title": title, "date": local(s["created_at"]).date().isoformat()})
 
+    live = {str(t["number"]) for t in incidents}
+    for k in [k for k in cache if k.split(":")[0] in ("incident", "resolved") and k.split(":")[1] not in live]:
+        del cache[k]
+
     return {
         "updated": now.isoformat(timespec="minutes"),
-        "incidents": {"date": last_day.isoformat() if last_day else None, "log": log},
+        "incidents": {"date": last_day.isoformat() if last_day else None, "days": INC_WINDOW,
+                      "count": len(inc), "log": log},
         "problems": out_p,
         "changes": out_c,
         "releases": out_r,

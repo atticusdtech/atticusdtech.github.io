@@ -31,7 +31,7 @@
 
     const inc = d.incidents || {};
     const today = new Date().toISOString().slice(0, 10);
-    const incLabel = 'Incidents resolved';
+    const incLabel = inc.count ? `Incidents resolved · ${inc.count} this week` : 'Incidents resolved';
     const incidents = (inc.log || []).slice(0, 3).map(b =>
       `<li data-s="done"><span class="now-title">${esc(b.headline)}</span><span class="now-detail">${esc(b.detail)}</span>${b.date ? `<span class="now-meta">${b.date === today ? 'Today' : day(b.date)}</span>` : ''}</li>`);
 
