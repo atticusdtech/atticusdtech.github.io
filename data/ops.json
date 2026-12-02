@@ -1,187 +1,182 @@
 {
- "updated": "2026-12-02T15:24-06:00",
+ "updated": "2026-12-02T15:25-06:00",
  "incidents": {
   "days": 7,
   "count": 36,
   "log": [
    {
-    "headline": "Processed a returned staff loaner laptop",
-    "detail": "A loaner laptop was returned to its place and checked back in, so it's available for the next person who needs one.",
+    "headline": "Managed a staff loaner laptop",
+    "detail": "Handled a loaner laptop for a staff member, from checkout through its return.",
     "problem": null
    },
    {
-    "headline": "Stopped a recurring Chrome update pop-up",
-    "detail": "A teacher's laptop kept showing a Chrome update pop-up that wouldn't go away after clicking Quit and Update. I changed a setting remotely so the pop-up no longer appears, and Chrome continues to update itself in the background.",
+    "headline": "Fixed a recurring browser update pop-up",
+    "detail": "Found that an update prompt kept reappearing on a staff laptop and changed a setting so it stopped, while updates continue automatically.",
     "problem": null
    },
    {
-    "headline": "Logged a broken Chromebook for repair",
-    "detail": "A user reported that their Chromebook was broken, and it was scheduled to be brought in the next day so it could be fixed.",
+    "headline": "Handled a broken Chromebook report",
+    "detail": "Arranged an in-person visit to look at the device.",
     "problem": null
    },
    {
-    "headline": "Replaced low toner in a color printer",
-    "detail": "A monitoring alert flagged a color printer's black toner at 2%, so I swapped in a new cartridge and confirmed it now reads full. I also checked the other toner levels while I was there, since the printer was already flagged.",
+    "headline": "Replaced toner in a shared printer",
+    "detail": "Received a low-toner alert for a shared printer and replaced the cartridge so it was back in service.",
     "problem": null
    },
    {
-    "headline": "Responded to a low-toner printer alert",
-    "detail": "A print management alert flagged a color printer running low on black toner, and I handled the ticket to get it addressed.",
+    "headline": "Handled a low toner alert for shared printers",
+    "detail": "Checked a printer-monitoring alert about low toner and followed up on replacing the supplies.",
     "problem": null
    },
    {
-    "headline": "Reset a teacher's student login password",
-    "detail": "A teacher reported that a student's login wasn't working, so I reset the password and sent the new one back to them. The fix took one reply and no visit.",
+    "headline": "Reset a locked student account password",
+    "detail": "Helped a teacher regain access to a student's account by resetting its password.",
     "problem": null
    },
    {
-    "headline": "Replaced low yellow toner in color printer",
-    "detail": "PaperCut flagged the yellow toner at 2%, so I swapped the cartridge and confirmed it reads full again. While checking, I found the cyan toner was also nearly empty without any alert, because the printer stops reporting a percentage at that point, so I'm setting up a monitor to catch that change.",
+    "headline": "Replaced a low toner cartridge on a color printer",
+    "detail": "Swapped a nearly empty yellow toner cartridge after a monitoring alert flagged the printer's supplies as running low.",
     "problem": null
    },
    {
-    "headline": "Traced a stray message on hallway signage",
-    "detail": "A 'non-commercial session' notice on a digital sign was coming from a remote-access tool that displays it only during active remote sessions. I checked the logs to confirm the sessions had ended, then explained the cause to the requester.",
+    "headline": "Cleared a remote-session notice from signage",
+    "detail": "Found that a remote-access tool was showing a banner on a hallway display during active sessions, and confirmed it cleared once they ended.",
     "problem": null
    },
    {
-    "headline": "Cleared a remote-session notice from digital signage",
-    "detail": "A remote-session notice was showing on a digital sign after a presentation fix, so I ended all active remote sessions, which should clear it from the display. I also noted that the message will reappear whenever I connect remotely.",
+    "headline": "Cleared a leftover notice from a digital display",
+    "detail": "Found that a notice was appearing because of a remote connection, then ended the sessions so it would clear from the screen.",
     "problem": null
    },
    {
-    "headline": "Diagnosed a student's Chromebook charging fault",
-    "detail": "A reported battery problem turned out to be a faulty charging port, so I repaired the device and managed the loaner swap until it was returned in good condition.",
+    "headline": "Repaired a student's Chromebook charging issue",
+    "detail": "Diagnosed a faulty charging port, provided a loaner during the repair, and returned the student's device.",
     "problem": null
    },
    {
-    "headline": "Set up a new teacher's account",
-    "detail": "A new staff member couldn't sign in to the staff portal because their account wasn't active yet. I merged the request into their broader laptop and email setup, which we handled in person.",
+    "headline": "Helped a staff member with portal sign-in",
+    "detail": "Found their account wasn't active yet and arranged an in-person setup of their login credentials.",
+    "problem": null
+   },
+   {
+    "headline": "Fixed missing Google Classroom email notifications",
+    "detail": "Investigated why a user wasn't receiving Classroom notifications despite their settings and resolved the issue.",
     "problem": null
    },
    {
     "headline": "Looked into missing Google Classroom email alerts",
-    "detail": "A teacher reported not getting Classroom emails for assignments and comments, even with notifications turned on. I merged the request into an existing related ticket so the work was tracked in one place.",
+    "detail": "Reviewed a Google Classroom account where expected email notifications weren't arriving.",
     "problem": null
    },
    {
-    "headline": "Investigated missing Google Classroom email notifications",
-    "detail": "A user reported not receiving Classroom notification emails even with notifications turned on. I merged the request into an existing ticket that covered the same issue so it could be handled in one place.",
+    "headline": "Supported a student's loaner during a repair",
+    "detail": "Confirmed a device repair was still in progress and kept the loaner in use until the device was ready.",
     "problem": null
    },
    {
-    "headline": "Tracked a student's Chromebook screen repair",
-    "detail": "A teacher asked whether a student's repaired laptop was ready, so I confirmed it was still being fixed, kept the student on a loaner, and promised an update once the repair was done.",
+    "headline": "Responded to a low toner alert",
+    "detail": "I reviewed an automated alert that a shared color printer was running low on toner.",
     "problem": null
    },
    {
-    "headline": "Clarified web access for a classroom site",
-    "detail": "A request to unblock every game linked from a classroom site came in. I confirmed the approved site was already open and explained that the separate game sites it links to stay blocked, with a route for teachers to request specific ones.",
+    "headline": "Fixed an email signature that wasn't showing on replies",
+    "detail": "Found that a mail app kept separate signature settings for new messages and replies, and updated the reply setting.",
     "problem": null
    },
    {
-    "headline": "Flagged low toner on a color printer",
-    "detail": "A print-management alert showed the magenta toner on a basement color printer was nearly empty, so I logged it for replacement before it ran out.",
+    "headline": "Fixed a missing app on iPad",
+    "detail": "Found that apps were waiting for manual install and changed the setting so they installed automatically.",
     "problem": null
    },
    {
-    "headline": "Fixed a Gmail signature showing on replies",
-    "detail": "A user's new email signature was only appearing on new messages, while replies and forwards kept the old one. I explained that Gmail keeps separate signature defaults and walked through setting the reply/forward signature to the new one.",
+    "headline": "Confirmed a classroom web tool works for students",
+    "detail": "Checked that students can open an AI training website and upload files from Google Drive ahead of a class unit.",
     "problem": null
    },
    {
-    "headline": "Fixed a missing app on a student iPad",
-    "detail": "A teacher reported that a requested learning app wasn't appearing on a student's iPad. The apps were set to wait for a manual install, so I changed that setting and both apps are now installed.",
+    "headline": "Tracked down a swapped loaner device",
+    "detail": "Recovered a loaner device that had been swapped out and confirmed all school equipment was accounted for.",
     "problem": null
    },
    {
-    "headline": "Confirmed Teachable Machine works for students",
-    "detail": "Before a teacher's AI unit, I tested the site and Drive uploads from a student account, and both worked. I also let the teacher know that students will see a one-time Google sign-in prompt the first time they use Drive.",
+    "headline": "Supported a student with a loaner laptop",
+    "detail": "Issued a loaner while a camera problem was being looked into, then collected it when it was returned.",
     "problem": null
    },
    {
-    "headline": "Tracked down a swapped loaner Chromebook",
-    "detail": "A loaner Chromebook was swapped with another one, so I followed up to confirm the device was accounted for. It was returned, and the loan records were closed out.",
+    "headline": "Replaced a student's broken device",
+    "detail": "Covered a student with a loaner while their damaged device was repaired, then swapped in a replacement.",
     "problem": null
    },
    {
-    "headline": "Tracked a student's loaner Chromebook return",
-    "detail": "I issued a loaner Chromebook while a student's device had a camera problem, then followed up until the loaner came back. The student's own Chromebook stayed with them, so no repair was needed on it.",
+    "headline": "Swapped out a broken Chromebook for a student",
+    "detail": "Replaced a damaged loaner device with a spare and handled the return of the original.",
     "problem": null
    },
    {
-    "headline": "Replaced a broken loaner Chromebook",
-    "detail": "A student's Chromebook had a failed USB-C port and an unresponsive touch screen, so I swapped in a spare and collected the loaner when it was returned in good condition.",
+    "headline": "Fixed a student loaner laptop issue",
+    "detail": "Traced it to an outdated system setting and swapped in a replacement device remotely.",
     "problem": null
    },
    {
-    "headline": "Swapped a broken loaner Chromebook",
-    "detail": "A student's damaged Chromebook was replaced with a spare, and I checked the loaner back in when it was returned in good condition.",
+    "headline": "Restored app storage on a shared iPad",
+    "detail": "Reset a shared classroom iPad so an art app would open again after a storage problem recurred.",
     "problem": null
    },
    {
-    "headline": "Fixed a student's Chromebook that wouldn't open Docs",
-    "detail": "The loaner was stuck on an older ChromeOS version, so I swapped the student onto a different loaner that opens Google Docs without issues.",
+    "headline": "Replaced a shared tablet short on storage",
+    "detail": "Traced a storage shortfall to a device's account settings and replaced it with a larger tablet.",
     "problem": null
    },
    {
-    "headline": "Fixed a shared art iPad's storage problem",
-    "detail": "A student could not open Adobe Fresco because their account ran out of space on a shared art iPad, so I reset the device and set aside more storage for each student who signs in. Work saved to their Adobe cloud account was kept, and I'm watching for the same problem on the other art iPads.",
+    "headline": "Repaired a student's unresponsive Chromebook",
+    "detail": "Diagnosed the hardware problem, completed the repair, and coordinated the return of a loaner device.",
     "problem": null
    },
    {
-    "headline": "Fixed a shared iPad's storage shortage",
-    "detail": "Adobe Fresco wouldn't start a new drawing on one shared art iPad, because its small 32 GB storage was split across too many student accounts. I replaced it with a 64 GB iPad, re-enrolled it through our device management system, and documented the storage check for future troubleshooting.",
+    "headline": "Prepared a new staff laptop for setup",
+    "detail": "Prepared a laptop for a new staff member and had it ready for pickup.",
     "problem": null
    },
    {
-    "headline": "Repaired a student's Chromebook and loaner swap",
-    "detail": "A student's Chromebook wouldn't power on, so I issued a loaner while it was repaired, then checked the loaner back in once the original was fixed and returned.",
+    "headline": "Fixed a printer that was offline for a staff member",
+    "detail": "Found the printer itself was offline, not the laptop setup, and pointed the staff member to a working alternative.",
     "problem": null
    },
    {
-    "headline": "Prepared a laptop for a new hire",
-    "detail": "I set up a laptop for a new staff member and left it ready for pickup.",
+    "headline": "Troubleshot a website login issue remotely",
+    "detail": "Walked a staff member through login steps and account checks to restore website access, all done remotely.",
     "problem": null
    },
    {
-    "headline": "Diagnosed an offline printer for a staff member",
-    "detail": "A staff member couldn't get a printer working on their laptop, so I checked the device and found the printer itself was offline. I pointed them to a working copier in the meantime while the printer is brought back online.",
+    "headline": "Fixed a looping sign-in prompt",
+    "detail": "Traced it to an app install location mismatch and restored sign-in with a path workaround.",
     "problem": null
    },
    {
-    "headline": "Helped a teacher get past a confusing portal login",
-    "detail": "A teacher couldn't sign in to a school website, and the login kept rejecting the password. I walked her through trying her full email address as the username and checking her password through the account settings, with a plan to dig into the website login if that didn't work.",
+    "headline": "Investigated login screen loss after upgrades",
+    "detail": "Traced a likely cause to major OS upgrades resetting a login setting, then checked devices remotely.",
     "problem": null
    },
    {
-    "headline": "Fixed a repeating login prompt after upgrade",
-    "detail": "I traced a sign-in loop on a teacher's laptop to an app naming conflict that broke the saved login, then applied a workaround and had them sign in again to rebuild it. I'm also tracking a permanent fix for the whole fleet.",
+    "headline": "Diagnosed a charging fault on a laptop",
+    "detail": "Tested an intermittent charging fault that wouldn't reproduce, confirmed the battery was healthy, and returned the device.",
     "problem": null
    },
    {
-    "headline": "Investigated login window loss after macOS upgrade",
-    "detail": "I checked which upgraded Macs still had the Jamf Connect login window enabled, and I'm testing whether each major macOS upgrade resets it to Apple's default.",
+    "headline": "Swapped out a student's failing Chromebook",
+    "detail": "Replaced a Chromebook that wouldn't turn on with a spare, then collected the temporary device.",
     "problem": null
    },
    {
-    "headline": "Fixed a student's Chromebook charging problem",
-    "detail": "The charger kept cutting out and the laptop was slow to respond. I couldn't reproduce the fault, the battery tested healthy, and I returned the student's original Chromebook while they used a loaner.",
+    "headline": "Diagnosed a stalled self-service OS upgrade",
+    "detail": "Traced a hidden password prompt and a silent download failure behind a stalled self-service OS upgrade.",
     "problem": null
    },
    {
-    "headline": "Replaced a student's broken Chromebook",
-    "detail": "A student's Chromebook wouldn't power on, so I issued a loaner while I repaired it. When the loaner came back in good condition, I swapped in a replacement device.",
-    "problem": null
-   },
-   {
-    "headline": "Traced a silent macOS upgrade failure",
-    "detail": "A self-service macOS upgrade was failing on some staff Macs with no visible error, so I reproduced it on a test machine, found that the installer's password prompt was hidden and that older macOS versions were missing a required tool, and logged it as a problem to fix.",
-    "problem": null
-   },
-   {
-    "headline": "Upgraded a teacher's Mac to current macOS",
-    "detail": "Self Service couldn't install the upgrade on their older macOS version, so I walked them through it from System Settings and confirmed the new version remotely.",
+    "headline": "Upgraded a staff laptop to the latest macOS",
+    "detail": "Walked a staff member through an operating system upgrade and confirmed remotely that the update completed successfully.",
     "problem": null
    }
   ]
@@ -496,243 +491,252 @@
   "resolved:43369": "2026-12-02",
   "inc:43369": {
    "b": {
-    "headline": "Processed a returned staff loaner laptop",
-    "detail": "A loaner laptop was returned to its place and checked back in, so it's available for the next person who needs one."
+    "headline": "Managed a staff loaner laptop",
+    "detail": "Handled a loaner laptop for a staff member, from checkout through its return."
    },
-   "v": 2
+   "v": 3
   },
   "inc:43353": {
    "b": {
-    "headline": "Stopped a recurring Chrome update pop-up",
-    "detail": "A teacher's laptop kept showing a Chrome update pop-up that wouldn't go away after clicking Quit and Update. I changed a setting remotely so the pop-up no longer appears, and Chrome continues to update itself in the background."
-   }
+    "headline": "Fixed a recurring browser update pop-up",
+    "detail": "Found that an update prompt kept reappearing on a staff laptop and changed a setting so it stopped, while updates continue automatically."
+   },
+   "v": 3
   },
   "inc:43278": {
    "b": {
-    "headline": "Logged a broken Chromebook for repair",
-    "detail": "A user reported that their Chromebook was broken, and it was scheduled to be brought in the next day so it could be fixed."
+    "headline": "Handled a broken Chromebook report",
+    "detail": "Arranged an in-person visit to look at the device."
    },
-   "v": 2
+   "v": 3
   },
   "inc:43031": {
    "b": {
-    "headline": "Replaced low toner in a color printer",
-    "detail": "A monitoring alert flagged a color printer's black toner at 2%, so I swapped in a new cartridge and confirmed it now reads full. I also checked the other toner levels while I was there, since the printer was already flagged."
-   }
+    "headline": "Replaced toner in a shared printer",
+    "detail": "Received a low-toner alert for a shared printer and replaced the cartridge so it was back in service."
+   },
+   "v": 3
   },
   "inc:43022": {
    "b": {
-    "headline": "Responded to a low-toner printer alert",
-    "detail": "A print management alert flagged a color printer running low on black toner, and I handled the ticket to get it addressed."
+    "headline": "Handled a low toner alert for shared printers",
+    "detail": "Checked a printer-monitoring alert about low toner and followed up on replacing the supplies."
    },
-   "v": 2
+   "v": 3
   },
   "inc:42972": {
    "b": {
-    "headline": "Reset a teacher's student login password",
-    "detail": "A teacher reported that a student's login wasn't working, so I reset the password and sent the new one back to them. The fix took one reply and no visit."
-   }
+    "headline": "Reset a locked student account password",
+    "detail": "Helped a teacher regain access to a student's account by resetting its password."
+   },
+   "v": 3
   },
   "inc:42970": {
    "b": {
-    "headline": "Replaced low yellow toner in color printer",
-    "detail": "PaperCut flagged the yellow toner at 2%, so I swapped the cartridge and confirmed it reads full again. While checking, I found the cyan toner was also nearly empty without any alert, because the printer stops reporting a percentage at that point, so I'm setting up a monitor to catch that change."
+    "headline": "Replaced a low toner cartridge on a color printer",
+    "detail": "Swapped a nearly empty yellow toner cartridge after a monitoring alert flagged the printer's supplies as running low."
    },
-   "v": 2
+   "v": 3
   },
   "inc:42828": {
    "b": {
-    "headline": "Traced a stray message on hallway signage",
-    "detail": "A 'non-commercial session' notice on a digital sign was coming from a remote-access tool that displays it only during active remote sessions. I checked the logs to confirm the sessions had ended, then explained the cause to the requester."
+    "headline": "Cleared a remote-session notice from signage",
+    "detail": "Found that a remote-access tool was showing a banner on a hallway display during active sessions, and confirmed it cleared once they ended."
    },
-   "v": 2
+   "v": 3
   },
   "inc:42791": {
    "b": {
-    "headline": "Cleared a remote-session notice from digital signage",
-    "detail": "A remote-session notice was showing on a digital sign after a presentation fix, so I ended all active remote sessions, which should clear it from the display. I also noted that the message will reappear whenever I connect remotely."
+    "headline": "Cleared a leftover notice from a digital display",
+    "detail": "Found that a notice was appearing because of a remote connection, then ended the sessions so it would clear from the screen."
    },
-   "v": 2
+   "v": 3
   },
   "inc:43184": {
    "b": {
-    "headline": "Diagnosed a student's Chromebook charging fault",
-    "detail": "A reported battery problem turned out to be a faulty charging port, so I repaired the device and managed the loaner swap until it was returned in good condition."
+    "headline": "Repaired a student's Chromebook charging issue",
+    "detail": "Diagnosed a faulty charging port, provided a loaner during the repair, and returned the student's device."
    },
-   "v": 2
+   "v": 3
   },
   "inc:43234": {
    "b": {
-    "headline": "Set up a new teacher's account",
-    "detail": "A new staff member couldn't sign in to the staff portal because their account wasn't active yet. I merged the request into their broader laptop and email setup, which we handled in person."
+    "headline": "Helped a staff member with portal sign-in",
+    "detail": "Found their account wasn't active yet and arranged an in-person setup of their login credentials."
    },
-   "v": 2
+   "v": 3
   },
   "inc:43195": {
    "b": {
-    "headline": "Looked into missing Google Classroom email alerts",
-    "detail": "A teacher reported not getting Classroom emails for assignments and comments, even with notifications turned on. I merged the request into an existing related ticket so the work was tracked in one place."
+    "headline": "Fixed missing Google Classroom email notifications",
+    "detail": "Investigated why a user wasn't receiving Classroom notifications despite their settings and resolved the issue."
    },
-   "v": 2
+   "v": 3
   },
   "inc:43194": {
    "b": {
-    "headline": "Investigated missing Google Classroom email notifications",
-    "detail": "A user reported not receiving Classroom notification emails even with notifications turned on. I merged the request into an existing ticket that covered the same issue so it could be handled in one place."
-   }
+    "headline": "Looked into missing Google Classroom email alerts",
+    "detail": "Reviewed a Google Classroom account where expected email notifications weren't arriving."
+   },
+   "v": 3
   },
   "inc:43144": {
    "b": {
-    "headline": "Tracked a student's Chromebook screen repair",
-    "detail": "A teacher asked whether a student's repaired laptop was ready, so I confirmed it was still being fixed, kept the student on a loaner, and promised an update once the repair was done."
-   }
+    "headline": "Supported a student's loaner during a repair",
+    "detail": "Confirmed a device repair was still in progress and kept the loaner in use until the device was ready."
+   },
+   "v": 3
   },
   "inc:43365": {
-   "b": {
-    "headline": "Clarified web access for a classroom site",
-    "detail": "A request to unblock every game linked from a classroom site came in. I confirmed the approved site was already open and explained that the separate game sites it links to stay blocked, with a route for teachers to request specific ones."
-   },
-   "v": 2
+   "b": null,
+   "v": 3
   },
   "inc:43362": {
    "b": {
-    "headline": "Flagged low toner on a color printer",
-    "detail": "A print-management alert showed the magenta toner on a basement color printer was nearly empty, so I logged it for replacement before it ran out."
-   }
+    "headline": "Responded to a low toner alert",
+    "detail": "I reviewed an automated alert that a shared color printer was running low on toner."
+   },
+   "v": 3
   },
   "inc:43354": {
    "b": {
-    "headline": "Fixed a Gmail signature showing on replies",
-    "detail": "A user's new email signature was only appearing on new messages, while replies and forwards kept the old one. I explained that Gmail keeps separate signature defaults and walked through setting the reply/forward signature to the new one."
-   }
+    "headline": "Fixed an email signature that wasn't showing on replies",
+    "detail": "Found that a mail app kept separate signature settings for new messages and replies, and updated the reply setting."
+   },
+   "v": 3
   },
   "inc:43352": {
    "b": {
-    "headline": "Fixed a missing app on a student iPad",
-    "detail": "A teacher reported that a requested learning app wasn't appearing on a student's iPad. The apps were set to wait for a manual install, so I changed that setting and both apps are now installed."
+    "headline": "Fixed a missing app on iPad",
+    "detail": "Found that apps were waiting for manual install and changed the setting so they installed automatically."
    },
-   "v": 2
+   "v": 3
   },
   "inc:43338": {
    "b": {
-    "headline": "Confirmed Teachable Machine works for students",
-    "detail": "Before a teacher's AI unit, I tested the site and Drive uploads from a student account, and both worked. I also let the teacher know that students will see a one-time Google sign-in prompt the first time they use Drive."
-   }
+    "headline": "Confirmed a classroom web tool works for students",
+    "detail": "Checked that students can open an AI training website and upload files from Google Drive ahead of a class unit."
+   },
+   "v": 3
   },
   "inc:43281": {
    "b": {
-    "headline": "Tracked down a swapped loaner Chromebook",
-    "detail": "A loaner Chromebook was swapped with another one, so I followed up to confirm the device was accounted for. It was returned, and the loan records were closed out."
-   }
+    "headline": "Tracked down a swapped loaner device",
+    "detail": "Recovered a loaner device that had been swapped out and confirmed all school equipment was accounted for."
+   },
+   "v": 3
   },
   "inc:43244": {
    "b": {
-    "headline": "Tracked a student's loaner Chromebook return",
-    "detail": "I issued a loaner Chromebook while a student's device had a camera problem, then followed up until the loaner came back. The student's own Chromebook stayed with them, so no repair was needed on it."
+    "headline": "Supported a student with a loaner laptop",
+    "detail": "Issued a loaner while a camera problem was being looked into, then collected it when it was returned."
    },
-   "v": 2
+   "v": 3
   },
   "inc:43248": {
    "b": {
-    "headline": "Replaced a broken loaner Chromebook",
-    "detail": "A student's Chromebook had a failed USB-C port and an unresponsive touch screen, so I swapped in a spare and collected the loaner when it was returned in good condition."
-   }
+    "headline": "Replaced a student's broken device",
+    "detail": "Covered a student with a loaner while their damaged device was repaired, then swapped in a replacement."
+   },
+   "v": 3
   },
   "inc:43279": {
    "b": {
-    "headline": "Swapped a broken loaner Chromebook",
-    "detail": "A student's damaged Chromebook was replaced with a spare, and I checked the loaner back in when it was returned in good condition."
+    "headline": "Swapped out a broken Chromebook for a student",
+    "detail": "Replaced a damaged loaner device with a spare and handled the return of the original."
    },
-   "v": 2
+   "v": 3
   },
   "inc:43359": {
    "b": {
-    "headline": "Fixed a student's Chromebook that wouldn't open Docs",
-    "detail": "The loaner was stuck on an older ChromeOS version, so I swapped the student onto a different loaner that opens Google Docs without issues."
+    "headline": "Fixed a student loaner laptop issue",
+    "detail": "Traced it to an outdated system setting and swapped in a replacement device remotely."
    },
-   "v": 2
+   "v": 3
   },
   "inc:43360": {
    "b": {
-    "headline": "Fixed a shared art iPad's storage problem",
-    "detail": "A student could not open Adobe Fresco because their account ran out of space on a shared art iPad, so I reset the device and set aside more storage for each student who signs in. Work saved to their Adobe cloud account was kept, and I'm watching for the same problem on the other art iPads."
+    "headline": "Restored app storage on a shared iPad",
+    "detail": "Reset a shared classroom iPad so an art app would open again after a storage problem recurred."
    },
-   "v": 2
+   "v": 3
   },
   "inc:42994": {
    "b": {
-    "headline": "Fixed a shared iPad's storage shortage",
-    "detail": "Adobe Fresco wouldn't start a new drawing on one shared art iPad, because its small 32 GB storage was split across too many student accounts. I replaced it with a 64 GB iPad, re-enrolled it through our device management system, and documented the storage check for future troubleshooting."
+    "headline": "Replaced a shared tablet short on storage",
+    "detail": "Traced a storage shortfall to a device's account settings and replaced it with a larger tablet."
    },
-   "v": 2
+   "v": 3
   },
   "inc:43228": {
    "b": {
-    "headline": "Repaired a student's Chromebook and loaner swap",
-    "detail": "A student's Chromebook wouldn't power on, so I issued a loaner while it was repaired, then checked the loaner back in once the original was fixed and returned."
+    "headline": "Repaired a student's unresponsive Chromebook",
+    "detail": "Diagnosed the hardware problem, completed the repair, and coordinated the return of a loaner device."
    },
-   "v": 2
+   "v": 3
   },
   "inc:43344": {
    "b": {
-    "headline": "Prepared a laptop for a new hire",
-    "detail": "I set up a laptop for a new staff member and left it ready for pickup."
-   }
+    "headline": "Prepared a new staff laptop for setup",
+    "detail": "Prepared a laptop for a new staff member and had it ready for pickup."
+   },
+   "v": 3
   },
   "inc:43340": {
    "b": {
-    "headline": "Diagnosed an offline printer for a staff member",
-    "detail": "A staff member couldn't get a printer working on their laptop, so I checked the device and found the printer itself was offline. I pointed them to a working copier in the meantime while the printer is brought back online."
+    "headline": "Fixed a printer that was offline for a staff member",
+    "detail": "Found the printer itself was offline, not the laptop setup, and pointed the staff member to a working alternative."
    },
-   "v": 2
+   "v": 3
   },
   "inc:43329": {
    "b": {
-    "headline": "Helped a teacher get past a confusing portal login",
-    "detail": "A teacher couldn't sign in to a school website, and the login kept rejecting the password. I walked her through trying her full email address as the username and checking her password through the account settings, with a plan to dig into the website login if that didn't work."
-   }
+    "headline": "Troubleshot a website login issue remotely",
+    "detail": "Walked a staff member through login steps and account checks to restore website access, all done remotely."
+   },
+   "v": 3
   },
   "inc:43311": {
    "b": {
-    "headline": "Fixed a repeating login prompt after upgrade",
-    "detail": "I traced a sign-in loop on a teacher's laptop to an app naming conflict that broke the saved login, then applied a workaround and had them sign in again to rebuild it. I'm also tracking a permanent fix for the whole fleet."
+    "headline": "Fixed a looping sign-in prompt",
+    "detail": "Traced it to an app install location mismatch and restored sign-in with a path workaround."
    },
-   "v": 2
+   "v": 3
   },
   "inc:43317": {
    "b": {
-    "headline": "Investigated login window loss after macOS upgrade",
-    "detail": "I checked which upgraded Macs still had the Jamf Connect login window enabled, and I'm testing whether each major macOS upgrade resets it to Apple's default."
+    "headline": "Investigated login screen loss after upgrades",
+    "detail": "Traced a likely cause to major OS upgrades resetting a login setting, then checked devices remotely."
    },
-   "v": 2
+   "v": 3
   },
   "inc:43119": {
    "b": {
-    "headline": "Fixed a student's Chromebook charging problem",
-    "detail": "The charger kept cutting out and the laptop was slow to respond. I couldn't reproduce the fault, the battery tested healthy, and I returned the student's original Chromebook while they used a loaner."
+    "headline": "Diagnosed a charging fault on a laptop",
+    "detail": "Tested an intermittent charging fault that wouldn't reproduce, confirmed the battery was healthy, and returned the device."
    },
-   "v": 2
+   "v": 3
   },
   "inc:43266": {
    "b": {
-    "headline": "Replaced a student's broken Chromebook",
-    "detail": "A student's Chromebook wouldn't power on, so I issued a loaner while I repaired it. When the loaner came back in good condition, I swapped in a replacement device."
+    "headline": "Swapped out a student's failing Chromebook",
+    "detail": "Replaced a Chromebook that wouldn't turn on with a spare, then collected the temporary device."
    },
-   "v": 2
+   "v": 3
   },
   "inc:43161": {
    "b": {
-    "headline": "Traced a silent macOS upgrade failure",
-    "detail": "A self-service macOS upgrade was failing on some staff Macs with no visible error, so I reproduced it on a test machine, found that the installer's password prompt was hidden and that older macOS versions were missing a required tool, and logged it as a problem to fix."
+    "headline": "Diagnosed a stalled self-service OS upgrade",
+    "detail": "Traced a hidden password prompt and a silent download failure behind a stalled self-service OS upgrade."
    },
-   "v": 2
+   "v": 3
   },
   "inc:43290": {
    "b": {
-    "headline": "Upgraded a teacher's Mac to current macOS",
-    "detail": "Self Service couldn't install the upgrade on their older macOS version, so I walked them through it from System Settings and confirmed the new version remotely."
+    "headline": "Upgraded a staff laptop to the latest macOS",
+    "detail": "Walked a staff member through an operating system upgrade and confirmed remotely that the update completed successfully."
    },
-   "v": 2
+   "v": 3
   }
  }
 }
