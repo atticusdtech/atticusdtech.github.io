@@ -207,7 +207,7 @@ Reply with ONLY a JSON object: {"headline": "...", "detail": "..."}"""
 
 def incident_bullet(client, cache, t):
     key = f"inc:{t['number']}"
-    if key in cache and (cache[key].get("b") or cache[key].get("v") == 3):
+    if key in cache and cache[key].get("v") == 3:
         return cache[key].get("b")
     b, final = _incident_bullet(client, t)
     if final:  # a parse failure is retried next run instead of cached as blank
