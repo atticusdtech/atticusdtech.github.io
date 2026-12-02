@@ -153,7 +153,7 @@ Reply with ONLY a JSON object: {"title": "..."}"""
 def ask(client, system, user):
     resp = client.messages.create(
         model=MODEL,
-        max_tokens=300,
+        max_tokens=1500,
         output_config={"effort": "low"},
         system=system,
         messages=[{"role": "user", "content": user}],
@@ -194,7 +194,8 @@ Rules:
 are thin; don't invent specifics.
 - Never include a person's name, room, building, identifiers, email, phone, the \
 school's name, or security specifics.
-- Anything about students' health, discipline, grades or records: {"headline": null}.
+- Anything about students' health, discipline, grades or records: {"headline": null}. \
+Routine device work for students (repairs, loaners, apps, accounts) is fine; keep it general.
 - headline: 3-7 words, no trailing period. detail: one or two sentences.
 
 Reply with ONLY a JSON object: {"headline": "...", "detail": "..."}"""
@@ -202,10 +203,13 @@ Reply with ONLY a JSON object: {"headline": "...", "detail": "..."}"""
 
 def incident_bullet(client, cache, t):
     key = f"inc:{t['number']}"
-    if key in cache:
+    if key in cache and (cache[key].get("b") or cache[key].get("v") == 2):
         return cache[key].get("b")
-    b = _incident_bullet(client, t)
-    cache[key] = {"b": b}
+    b, final = _incident_bullet(client, t)
+    if final:  # a parse failure is retried next run instead of cached as blank
+        cache[key] = {"b": b, "v": 2}
+    else:
+        print(f"incident bullet: no usable reply, will retry ({t['number']})")
     return b
 
 
@@ -220,8 +224,10 @@ def _incident_bullet(client, t):
     notes = (redact(t.get("resolution_description")) + " " + replies).strip()[:1500]
     out = ask(client, INCIDENT_PROMPT,
               f"Category: {category}\nTitle: {title}\nRequest: {desc}\nResolution notes: {notes}")
+    if "headline" not in out:
+        return None, False
     head, detail = (out.get("headline") or "").strip(), (out.get("detail") or "").strip()
-    return {"headline": head, "detail": detail} if head and detail else None
+    return ({"headline": head, "detail": detail} if head and detail else None), True
 
 
 _detail = {}
