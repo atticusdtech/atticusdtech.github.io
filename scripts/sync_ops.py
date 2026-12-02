@@ -50,6 +50,7 @@ SCHOOL_TERMS = [
     "BZAEDS",
 ]
 TAG_RE = re.compile(r"<[^>]+>")
+SERIAL_RE = re.compile(r"\b(?=[A-Z0-9]*\d)[A-Z0-9]{10,}\b|\bIT\d{4,}\b")
 
 
 def redact(text):
@@ -58,6 +59,7 @@ def redact(text):
     text = html.unescape(TAG_RE.sub(" ", text))
     text = EMAIL_RE.sub("[redacted]", text)
     text = PHONE_RE.sub("[redacted]", text)
+    text = SERIAL_RE.sub("[redacted]", text)
     for term in SCHOOL_TERMS:
         text = re.sub(re.escape(term), "[redacted]", text, flags=re.IGNORECASE)
     return re.sub(r"\s+", " ", text).strip()
@@ -199,7 +201,7 @@ Reply with ONLY a JSON object: {"headline": "...", "detail": "..."}"""
 
 
 def incident_bullet(client, cache, t):
-    key = f"incident:{t['number']}"
+    key = f"inc:{t['number']}"
     if key in cache:
         return cache[key].get("b")
     b = _incident_bullet(client, t)
@@ -211,11 +213,25 @@ def _incident_bullet(client, t):
     category = (t.get("category") or {}).get("name", "")
     title = redact(t.get("name"))
     desc = redact(t.get("description_no_html") or t.get("description"))[:800]
-    notes = redact(t.get("resolution_description"))[:1200]
+    # my public replies carry what I actually did; private notes stay out
+    mine_ = [c for c in detail(t).get("comments") or []
+             if (c.get("user") or {}).get("id") == MY_USER_ID and not c.get("is_private")]
+    replies = " | ".join(redact(c.get("body")) for c in mine_[-2:])
+    notes = (redact(t.get("resolution_description")) + " " + replies).strip()[:1500]
     out = ask(client, INCIDENT_PROMPT,
               f"Category: {category}\nTitle: {title}\nRequest: {desc}\nResolution notes: {notes}")
     head, detail = (out.get("headline") or "").strip(), (out.get("detail") or "").strip()
     return {"headline": head, "detail": detail} if head and detail else None
+
+
+_detail = {}
+
+
+def detail(t):
+    """Full incident record (audits, comments), fetched once per run."""
+    if t["id"] not in _detail:
+        _detail[t["id"]] = sd_get(f"incidents/{t['id']}.json", {"layout": "long"}).json()
+    return _detail[t["id"]]
 
 
 RESOLVED_RE = re.compile(r"'State' changed from '[^']*' to 'Resolved'")
@@ -226,7 +242,7 @@ def resolved_on(cache, t):
     key = f"resolved:{t['number']}"
     if key in cache:
         return datetime.fromisoformat(cache[key]).date()
-    rec = sd_get(f"incidents/{t['id']}.json", {"layout": "long"}).json()
+    rec = detail(t)
     hits = [a["created_at"] for a in rec.get("audits") or []
             if RESOLVED_RE.search((a.get("message") or "").replace("\u200b", ""))]
     if not hits:
@@ -338,7 +354,8 @@ def build(client, cache, now, incidents, problems, changes, releases, solutions)
             out_s.append({"title": title, "date": local(s["created_at"]).date().isoformat()})
 
     live = {str(t["number"]) for t in incidents}
-    for k in [k for k in cache if k.split(":")[0] in ("incident", "resolved") and k.split(":")[1] not in live]:
+    for k in [k for k in cache if k.startswith("incident:") or
+              (k.split(":")[0] in ("inc", "resolved") and k.split(":")[1] not in live)]:
         del cache[k]
 
     return {
