@@ -1,7 +1,9 @@
 {
- "updated": "2026-12-02T11:43-06:00",
+ "updated": "2026-12-02T15:15-06:00",
  "incidents": {
   "date": "2026-12-02",
+  "days": 7,
+  "count": 35,
   "log": [
    {
     "headline": "Fixed a recurring browser update pop-up",
@@ -10,14 +12,26 @@
     "problem": null
    },
    {
-    "headline": "Swapped a faulty loaner laptop",
-    "detail": "A loaner device was replaced with another one and the original was returned on December 1, 2026. I handled the swap without collecting the borrower's details, which I now know to ask for up front.",
-    "date": "2026-12-01",
+    "headline": "Replaced a nearly empty printer toner",
+    "detail": "PaperCut flagged a color printer's black toner at 2%, so I swapped in a new cartridge and confirmed the printer reported it as full again.",
+    "date": "2026-12-02",
+    "problem": null
+   },
+   {
+    "headline": "Looked into missing Google Classroom emails",
+    "detail": "A staff member reported they weren't getting Classroom notifications for assignments and teacher comments even with notifications turned on, so I investigated why the emails weren't arriving.",
+    "date": "2026-12-02",
     "problem": null
    },
    {
     "headline": "Fixed an email signature that wouldn't update",
     "detail": "A staff member's new signature showed up on new emails but not on replies or forwards, so I checked the account's signature settings and made sure the new one applied to every message type.",
+    "date": "2026-12-01",
+    "problem": null
+   },
+   {
+    "headline": "Swapped a faulty loaner laptop",
+    "detail": "A loaner device was replaced with another one and the original was returned on December 1, 2026. I handled the swap without collecting the borrower's details, which I now know to ask for up front.",
     "date": "2026-12-01",
     "problem": null
    },
@@ -28,21 +42,15 @@
     "problem": null
    },
    {
-    "headline": "Helped a staff member regain portal access",
-    "detail": "A staff member couldn't log in to a school portal, and the password reset wasn't working either. I worked through the problem with them until they could get back in.",
-    "date": "2026-11-30",
-    "problem": null
-   },
-   {
     "headline": "Prepped a laptop for a new hire",
     "detail": "I set up a laptop for a new staff member in the admissions department so it was ready to use when they started.",
     "date": "2026-11-30",
     "problem": null
    },
    {
-    "headline": "Stopped a laptop camera from auto-moving",
-    "detail": "A teacher's video picture kept panning and zooming even though the video app's setting was off. The cause was a system-level camera effect on their laptop, which the app setting doesn't control, so I turned it off and they confirmed the fix.",
-    "date": "2026-11-23",
+    "headline": "Helped a staff member regain portal access",
+    "detail": "A staff member couldn't log in to a school portal, and the password reset wasn't working either. I worked through the problem with them until they could get back in.",
+    "date": "2026-11-30",
     "problem": null
    }
   ]
@@ -246,12 +254,6 @@
     "detail": "A teacher's video picture kept panning and zooming even though the video app's setting was off. The cause was a system-level camera effect on their laptop, which the app setting doesn't control, so I turned it off and they confirmed the fix."
    }
   },
-  "incident:42903": {
-   "b": {
-    "headline": "Swapped a damaged student Chromebook",
-    "detail": "A student's Chromebook had a cracked screen and a broken hinge, so I issued a loaner while I kept their device for repair. When the loaner came back in good condition, I replaced it with a spare and closed out the ticket."
-   }
-  },
   "incident:43196": {
    "b": null
   },
@@ -264,55 +266,7 @@
   "incident:43143": {
    "b": null
   },
-  "incident:43060": {
-   "b": {
-    "headline": "Repaired a student's broken Chromebook",
-    "detail": "I repaired the student's damaged Chromebook and returned it to them. Once the loaner came back in good condition, I closed out the swap."
-   }
-  },
-  "incident:43059": {
-   "b": null
-  },
-  "incident:43104": {
-   "b": null
-  },
-  "incident:43045": {
-   "b": null
-  },
-  "incident:43084": {
-   "b": null
-  },
   "incident:43206": {
-   "b": null
-  },
-  "incident:43191": {
-   "b": null
-  },
-  "incident:43186": {
-   "b": {
-    "headline": "Restored a missing app on a staff Mac remotely",
-    "detail": "A staff member's app search was broken after the disk filled up, so I rebuilt the search index remotely, which brought the app back within a minute. I also set up a copier queue for them and supported their move to the latest macOS."
-   }
-  },
-  "incident:43040": {
-   "b": {
-    "headline": "Set up a replacement MacBook Air for a teacher",
-    "detail": "I enrolled a new MacBook Air in our device management system and moved the teacher's files over from their old laptop. The swap was completed on October 29, 2026."
-   }
-  },
-  "incident:43146": {
-   "b": null
-  },
-  "incident:43140": {
-   "b": null
-  },
-  "incident:43139": {
-   "b": null
-  },
-  "incident:43316": {
-   "b": null
-  },
-  "incident:43188": {
    "b": null
   },
   "incident:43312": {
@@ -340,12 +294,6 @@
    "b": {
     "headline": "Unblocked a rhyming website for a music class",
     "detail": "A teacher asked for a rhyming dictionary site to be unblocked so students could use it for songwriting, and I reviewed the request and allowed access."
-   }
-  },
-  "incident:43051": {
-   "b": {
-    "headline": "Swapped a student's broken Chromebook hinge",
-    "detail": "A student's Chromebook had a hinge that was coming fully off, so I issued a loaner while it was with IT. When the loaner came back in good condition, I gave the student a spare device to keep."
    }
   },
   "incident:43319": {
@@ -468,6 +416,146 @@
   "change:13": {
    "h": "a18da7a224db",
    "t": null
+  },
+  "resolved:43365": "2026-12-01",
+  "resolved:43362": "2026-12-01",
+  "resolved:43354": "2026-12-01",
+  "resolved:43353": "2026-12-02",
+  "resolved:43352": "2026-12-01",
+  "resolved:43344": "2026-11-30",
+  "resolved:43340": "2026-11-30",
+  "resolved:43338": "2026-12-01",
+  "resolved:43331": "2026-11-23",
+  "resolved:43329": "2026-11-30",
+  "resolved:43327": "2026-11-23",
+  "resolved:43319": "2026-11-24",
+  "resolved:43315": "2026-11-23",
+  "resolved:43312": "2026-11-20",
+  "resolved:43311": "2026-11-30",
+  "resolved:43304": "2026-11-20",
+  "resolved:43302": "2026-11-20",
+  "resolved:43301": "2026-11-20",
+  "resolved:43300": "2026-11-20",
+  "resolved:43296": "2026-11-19",
+  "resolved:43293": "2026-11-19",
+  "resolved:43292": "2026-11-19",
+  "resolved:43285": "2026-11-19",
+  "resolved:43281": "2026-12-01",
+  "resolved:43278": "2026-12-02",
+  "resolved:43265": "2026-11-17",
+  "resolved:43263": "2026-11-17",
+  "resolved:43249": "2026-11-16",
+  "resolved:43247": "2026-11-16",
+  "resolved:43238": "2026-11-16",
+  "resolved:43226": "2026-11-13",
+  "resolved:43223": "2026-11-13",
+  "resolved:43217": "2026-11-12",
+  "resolved:43216": "2026-11-13",
+  "resolved:43214": "2026-11-13",
+  "resolved:43209": "2026-11-12",
+  "resolved:43207": "2026-11-12",
+  "resolved:43206": "2026-11-12",
+  "resolved:43200": "2026-11-11",
+  "resolved:43199": "2026-11-11",
+  "resolved:43198": "2026-11-11",
+  "resolved:43197": "2026-11-11",
+  "resolved:43196": "2026-11-11",
+  "resolved:43190": "2026-11-11",
+  "resolved:43183": "2026-11-19",
+  "resolved:43182": "2026-11-13",
+  "resolved:43181": "2026-11-11",
+  "resolved:43180": "2026-11-11",
+  "resolved:43179": "2026-11-11",
+  "resolved:43178": "2026-11-11",
+  "resolved:43169": "2026-11-10",
+  "resolved:43165": "2026-11-10",
+  "resolved:43164": "2026-11-13",
+  "resolved:43158": "2026-11-10",
+  "resolved:43157": "2026-11-09",
+  "resolved:43150": "2026-11-10",
+  "resolved:43143": "2026-11-06",
+  "resolved:43141": "2026-11-12",
+  "resolved:43129": "2026-11-06",
+  "resolved:43127": "2026-11-05",
+  "resolved:43120": "2026-11-06",
+  "resolved:43101": "2026-11-10",
+  "resolved:43099": "2026-11-05",
+  "resolved:43094": "2026-11-04",
+  "resolved:43088": "2026-11-03",
+  "resolved:43085": "2026-11-05",
+  "resolved:43080": "2026-11-05",
+  "resolved:43077": "2026-11-05",
+  "resolved:43076": "2026-11-04",
+  "resolved:43067": "2026-11-05",
+  "resolved:43052": "2026-11-05",
+  "resolved:43033": "2026-11-05",
+  "resolved:43026": "2026-11-05",
+  "resolved:43021": "2026-11-05",
+  "resolved:43019": "2026-11-05",
+  "resolved:43017": "2026-11-05",
+  "resolved:43016": "2026-11-06",
+  "resolved:43009": "2026-11-05",
+  "resolved:43006": "2026-11-05",
+  "resolved:43005": "2026-11-05",
+  "resolved:43004": "2026-11-05",
+  "resolved:42996": "2026-11-05",
+  "resolved:42995": "2026-11-05",
+  "resolved:42993": "2026-11-05",
+  "resolved:42992": "2026-11-05",
+  "resolved:42986": "2026-11-05",
+  "resolved:42982": "2026-11-05",
+  "resolved:42975": "2026-11-05",
+  "resolved:42974": "2026-11-05",
+  "resolved:42971": "2026-11-05",
+  "resolved:42956": "2026-11-05",
+  "resolved:43184": "2026-12-02",
+  "resolved:43244": "2026-12-01",
+  "resolved:43248": "2026-12-01",
+  "resolved:43279": "2026-12-01",
+  "resolved:43359": "2026-12-01",
+  "resolved:43360": "2026-12-01",
+  "resolved:43228": "2026-12-01",
+  "resolved:43154": "2026-11-10",
+  "resolved:43317": "2026-11-30",
+  "resolved:43119": "2026-11-30",
+  "resolved:43266": "2026-11-30",
+  "resolved:43161": "2026-11-30",
+  "resolved:43290": "2026-11-30",
+  "incident:43031": {
+   "b": {
+    "headline": "Replaced a nearly empty printer toner",
+    "detail": "PaperCut flagged a color printer's black toner at 2%, so I swapped in a new cartridge and confirmed the printer reported it as full again."
+   }
+  },
+  "incident:43022": {
+   "b": null
+  },
+  "incident:42972": {
+   "b": null
+  },
+  "incident:42970": {
+   "b": null
+  },
+  "incident:42828": {
+   "b": null
+  },
+  "incident:42791": {
+   "b": null
+  },
+  "incident:43234": {
+   "b": null
+  },
+  "incident:43195": {
+   "b": null
+  },
+  "incident:43194": {
+   "b": {
+    "headline": "Looked into missing Google Classroom emails",
+    "detail": "A staff member reported they weren't getting Classroom notifications for assignments and teacher comments even with notifications turned on, so I investigated why the emails weren't arriving."
+   }
+  },
+  "incident:43144": {
+   "b": null
   }
  }
 }
