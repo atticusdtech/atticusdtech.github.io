@@ -1,8 +1,32 @@
 {
- "updated": "2026-12-01T05:05-06:00",
+ "updated": "2026-12-02T11:43-06:00",
  "incidents": {
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "log": [
+   {
+    "headline": "Fixed a recurring browser update pop-up",
+    "detail": "A teacher kept getting a Chrome update pop-up that wouldn't go away after clicking update, so I turned it off on her laptop since Chrome keeps itself updated.",
+    "date": "2026-12-02",
+    "problem": null
+   },
+   {
+    "headline": "Swapped a faulty loaner laptop",
+    "detail": "A loaner device was replaced with another one and the original was returned on December 1, 2026. I handled the swap without collecting the borrower's details, which I now know to ask for up front.",
+    "date": "2026-12-01",
+    "problem": null
+   },
+   {
+    "headline": "Fixed an email signature that wouldn't update",
+    "detail": "A staff member's new signature showed up on new emails but not on replies or forwards, so I checked the account's signature settings and made sure the new one applied to every message type.",
+    "date": "2026-12-01",
+    "problem": null
+   },
+   {
+    "headline": "Repaired a student Chromebook and returned loaner",
+    "detail": "A student's Chromebook would not turn on, so I issued a loaner while I repaired the original. I returned the repaired device to the student and got the loaner back in good condition.",
+    "date": "2026-12-01",
+    "problem": null
+   },
    {
     "headline": "Helped a staff member regain portal access",
     "detail": "A staff member couldn't log in to a school portal, and the password reset wasn't working either. I worked through the problem with them until they could get back in.",
@@ -19,36 +43,6 @@
     "headline": "Stopped a laptop camera from auto-moving",
     "detail": "A teacher's video picture kept panning and zooming even though the video app's setting was off. The cause was a system-level camera effect on their laptop, which the app setting doesn't control, so I turned it off and they confirmed the fix.",
     "date": "2026-11-23",
-    "problem": null
-   },
-   {
-    "headline": "Swapped a damaged student Chromebook",
-    "detail": "A student's Chromebook had a cracked screen and a broken hinge, so I issued a loaner while I kept their device for repair. When the loaner came back in good condition, I replaced it with a spare and closed out the ticket.",
-    "date": "2026-11-20",
-    "problem": null
-   },
-   {
-    "headline": "Repaired a student's broken Chromebook",
-    "detail": "I repaired the student's damaged Chromebook and returned it to them. Once the loaner came back in good condition, I closed out the swap.",
-    "date": "2026-11-20",
-    "problem": null
-   },
-   {
-    "headline": "Restored a missing app on a staff Mac remotely",
-    "detail": "A staff member's app search was broken after the disk filled up, so I rebuilt the search index remotely, which brought the app back within a minute. I also set up a copier queue for them and supported their move to the latest macOS.",
-    "date": "2026-11-20",
-    "problem": "PRB-11"
-   },
-   {
-    "headline": "Set up a replacement MacBook Air for a teacher",
-    "detail": "I enrolled a new MacBook Air in our device management system and moved the teacher's files over from their old laptop. The swap was completed on October 29, 2026.",
-    "date": "2026-11-20",
-    "problem": "PRB-11"
-   },
-   {
-    "headline": "Responded to a low black toner alert",
-    "detail": "The print management system flagged two shared printers with black toner down to 2%, and I handled the alert. Resolution details weren't recorded in the ticket.",
-    "date": "2026-11-20",
     "problem": null
    }
   ]
@@ -151,6 +145,16 @@
    "incidents": 2,
    "start": "2026-10-29",
    "date": "2026-11-20"
+  },
+  {
+   "id": "CHG-16",
+   "title": "Move student loaner Chromebooks to new OU",
+   "state": "completed",
+   "fixes": [],
+   "releases": [],
+   "incidents": 1,
+   "start": "2026-12-01",
+   "date": "2026-12-01"
   }
  ],
  "releases": [
@@ -388,6 +392,82 @@
   },
   "incident:43311": {
    "b": null
+  },
+  "incident:43184": {
+   "b": null
+  },
+  "incident:43278": {
+   "b": null
+  },
+  "incident:43353": {
+   "b": {
+    "headline": "Fixed a recurring browser update pop-up",
+    "detail": "A teacher kept getting a Chrome update pop-up that wouldn't go away after clicking update, so I turned it off on her laptop since Chrome keeps itself updated."
+   }
+  },
+  "incident:43365": {
+   "b": null
+  },
+  "incident:43281": {
+   "b": {
+    "headline": "Swapped a faulty loaner laptop",
+    "detail": "A loaner device was replaced with another one and the original was returned on December 1, 2026. I handled the swap without collecting the borrower's details, which I now know to ask for up front."
+   }
+  },
+  "incident:43244": {
+   "b": null
+  },
+  "incident:43248": {
+   "b": null
+  },
+  "incident:43279": {
+   "b": null
+  },
+  "incident:43362": {
+   "b": null
+  },
+  "incident:43359": {
+   "b": null
+  },
+  "incident:43360": {
+   "b": null
+  },
+  "incident:42994": {
+   "b": null
+  },
+  "incident:43354": {
+   "b": {
+    "headline": "Fixed an email signature that wouldn't update",
+    "detail": "A staff member's new signature showed up on new emails but not on replies or forwards, so I checked the account's signature settings and made sure the new one applied to every message type."
+   }
+  },
+  "incident:43228": {
+   "b": {
+    "headline": "Repaired a student Chromebook and returned loaner",
+    "detail": "A student's Chromebook would not turn on, so I issued a loaner while I repaired the original. I returned the repaired device to the student and got the loaner back in good condition."
+   }
+  },
+  "incident:43352": {
+   "b": null
+  },
+  "incident:43154": {
+   "b": null
+  },
+  "change:16": {
+   "h": "e4f82f169be5",
+   "t": "Move student loaner Chromebooks to new OU"
+  },
+  "change:15": {
+   "h": "7099f1acf927",
+   "t": null
+  },
+  "change:14": {
+   "h": "ff0ffdbb50a6",
+   "t": null
+  },
+  "change:13": {
+   "h": "a18da7a224db",
+   "t": null
   }
  }
 }
