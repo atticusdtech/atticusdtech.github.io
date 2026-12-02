@@ -51,7 +51,7 @@
     // --- summary strip
     const openC = changes.filter(c => c.state !== 'completed').length;
     const strip = `<div class="strip">
-      <div class="step">${tag('inc', 'Incidents')}<div class="v">${(d.incidents && d.incidents.count) ?? incLog.length}</div><div class="l">resolved, last ${(d.incidents && d.incidents.days) || 7} days</div></div>
+      <div class="step">${tag('inc', 'Incidents')}<div class="v">${incLog.length}</div><div class="l">resolved, last ${(d.incidents && d.incidents.days) || 7} days</div></div>
       <div class="step">${tag('prb', 'Problems')}<div class="v">${(d.problems || []).length}</div><div class="l">solved, last 2 weeks</div></div>
       <div class="step">${tag('chg', 'Changes')}<div class="v">${openC}</div><div class="l">in flight · ${changes.length - openC} done</div></div>
       <div class="step">${tag('rel', 'Releases')}<div class="v">${(d.releases || []).length}</div><div class="l">in flight</div></div>
@@ -70,9 +70,8 @@
     }));
     const tProblems = table(['Problem', { t: 'Incidents', num: true }, 'Fixed by', 'Solved'], (d.problems || []).map(p =>
       `<tr><td><span class="rid">${p.id}</span> ${esc(p.title)}</td><td class="num">${p.incidents}</td><td>${(p.changes || []).join(', ') || '—'}</td><td>${day(p.date)}</td></tr>`));
-    const tIncidents = table(['Incident', 'Problem', 'Resolved'], incLog.map(b =>
-      `<tr><td><b>${esc(b.headline)}.</b> <span class="muted">${esc(b.detail)}</span></td><td>${b.problem || '—'}</td><td>${day(b.date)}</td></tr>`));
-    const hiddenInc = Math.max(0, ((d.incidents && d.incidents.count) || 0) - incLog.length);
+    const tIncidents = table(['Incident', 'Problem'], incLog.map(b =>
+      `<tr><td><b>${esc(b.headline)}.</b> <span class="muted">${esc(b.detail)}</span></td><td>${b.problem || '—'}</td></tr>`));
     const sol = d.solutions || [];
     const tSolutions = sol.length ? `<h2>Solutions</h2>${table(['Article', 'Published'], sol.map(s => `<tr><td>${esc(s.title)}</td><td>${day(s.date)}</td></tr>`))}` : '';
 
@@ -85,12 +84,12 @@
       <h2>Changes</h2>${tChanges}
       <h2>Releases</h2>${tReleases}
       <h2>Problems solved</h2>${tProblems}
-      <h2>Incidents resolved</h2>${tIncidents}${hiddenInc ? `<p class="note">${plural(hiddenInc, 'more incident')} left off for privacy.</p>` : ''}
+      <h2>Incidents resolved</h2>${tIncidents}
       ${tSolutions}`;
 
     const u = new Date(d.updated);
     document.getElementById('updated').textContent =
-      u.toLocaleDateString('en-US', { month: 'long', day: 'numeric' }) + ', ' + u.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' });
+      u.toLocaleDateString('en-US', { month: 'long', day: 'numeric' });
   }
 
   fetch('data/ops.json', { cache: 'no-cache' })

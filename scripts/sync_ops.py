@@ -181,33 +181,37 @@ def public_title(client, cache, kind, rec):
 
 
 INCIDENT_PROMPT = """You turn a school IT administrator's resolved help-desk incident \
-into one changelog-style bullet for their public portfolio site, first person, past \
-tense, plain language.
+into one short, deliberately generic changelog bullet for their public portfolio site, \
+first person, past tense, plain language. Generalize hard: a reader should learn the \
+kind of work, never the particular case.
 
 Style:
-  headline: "Fixed a teacher's printing remotely"
-  detail: "Their screenshot pointed to a bad printer setup, so I connected to the \
-laptop and rebuilt it without a visit."
+  headline: "Fixed a printing problem on a staff laptop"
+  detail: "Traced it to a bad printer setup and fixed it remotely."
 
 Rules:
-- Only use facts in the title, request and notes. Keep it general when details \
-are thin; don't invent specifics.
-- Never include a person's name, room, building, identifiers, email, phone, the \
-school's name, or security specifics.
+- Only use facts in the title, request and notes; when in doubt, say less.
+- Describe people only by broad role ("a teacher", "a staff member", "a student"), \
+never by name, gender pronoun, grade, department or job title.
+- Leave out every specific: dates, times, rooms, buildings, floors, device names, \
+models, colors, sizes, counts, serials, asset or loaner numbers, OS versions, error \
+text, website or app names (other than Apple, Google, Jamf, Microsoft, macOS, ChromeOS), \
+the school's name, and security specifics. Say "an app", "a website", "a printer".
+- No follow-up plans, promises or ticket housekeeping (merges, logging, notes).
 - Anything about students' health, discipline, grades or records: {"headline": null}. \
-Routine device work for students (repairs, loaners, apps, accounts) is fine; keep it general.
-- headline: 3-7 words, no trailing period. detail: one or two sentences.
+Routine device work for students (repairs, loaners, apps, accounts) is fine.
+- headline: 3-7 words, no trailing period. detail: one sentence, at most 20 words.
 
 Reply with ONLY a JSON object: {"headline": "...", "detail": "..."}"""
 
 
 def incident_bullet(client, cache, t):
     key = f"inc:{t['number']}"
-    if key in cache and (cache[key].get("b") or cache[key].get("v") == 2):
+    if key in cache and (cache[key].get("b") or cache[key].get("v") == 3):
         return cache[key].get("b")
     b, final = _incident_bullet(client, t)
     if final:  # a parse failure is retried next run instead of cached as blank
-        cache[key] = {"b": b, "v": 2}
+        cache[key] = {"b": b, "v": 3}
     else:
         print(f"incident bullet: no usable reply, will retry ({t['number']})")
     return b
@@ -308,7 +312,8 @@ def build(client, cache, now, incidents, problems, changes, releases, solutions)
             pr = t.get("problem") or t.get("problems") or []
             pr = pr if isinstance(pr, list) else [pr]
             prob = next((pid[x["id"]] for x in pr if isinstance(x, dict) and x.get("id") in pid), None)
-            log.append({**b, "date": d.isoformat(), "problem": prob})
+            if all(x["headline"].lower() != b["headline"].lower() for x in log):
+                log.append({**b, "problem": prob})
             last_day = last_day or d
 
     out_p = []
@@ -366,7 +371,7 @@ def build(client, cache, now, incidents, problems, changes, releases, solutions)
 
     return {
         "updated": now.isoformat(timespec="minutes"),
-        "incidents": {"date": last_day.isoformat() if last_day else None, "days": INC_WINDOW,
+        "incidents": {"days": INC_WINDOW,
                       "count": len(inc), "log": log},
         "problems": out_p,
         "changes": out_c,

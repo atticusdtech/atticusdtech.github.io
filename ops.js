@@ -30,10 +30,9 @@
       `Solved ${day(p.date)}${p.incidents ? ` · ${plural(p.incidents, 'linked incident')}` : ''}`));
 
     const inc = d.incidents || {};
-    const today = new Date().toISOString().slice(0, 10);
-    const incLabel = inc.count ? `Incidents resolved · ${inc.count} this week` : 'Incidents resolved';
+    const incLabel = 'Incidents resolved this week';
     const incidents = (inc.log || []).slice(0, 3).map(b =>
-      `<li data-s="done"><span class="now-title">${esc(b.headline)}</span><span class="now-detail">${esc(b.detail)}</span>${b.date ? `<span class="now-meta">${b.date === today ? 'Today' : day(b.date)}</span>` : ''}</li>`);
+      `<li data-s="done"><span class="now-title">${esc(b.headline)}</span><span class="now-detail">${esc(b.detail)}</span></li>`);
 
     const solutions = (d.solutions || []).map(s => item('done', s.title, day(s.date)));
 
