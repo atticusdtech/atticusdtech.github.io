@@ -1,9 +1,24 @@
 {
- "updated": "2026-12-02T15:25-06:00",
+ "updated": "2026-12-04T05:10-06:00",
  "incidents": {
   "days": 7,
-  "count": 36,
+  "count": 40,
   "log": [
+   {
+    "headline": "Cleared up a mistaken equipment loan",
+    "detail": "Sorted out a mix-up that had left a staff member with a return to make.",
+    "problem": null
+   },
+   {
+    "headline": "Set up a tablet with requested apps",
+    "detail": "Prepared a school iPad with a set of grade-level apps requested by a teacher and arranged pickup.",
+    "problem": null
+   },
+   {
+    "headline": "Set up audio and display for an event",
+    "detail": "Prepared a microphone and projector screen in a meeting room ahead of a staff event, with wireless presenting enabled.",
+    "problem": null
+   },
    {
     "headline": "Managed a staff loaner laptop",
     "detail": "Handled a loaner laptop for a staff member, from checkout through its return.",
@@ -222,6 +237,16 @@
    ],
    "incidents": 0,
    "start": "2026-11-23",
+   "date": null
+  },
+  {
+   "id": "CHG-18",
+   "title": "Add Hebrew keyboard to loaner Macs, U.S. default",
+   "state": "scheduled",
+   "fixes": [],
+   "releases": [],
+   "incidents": 0,
+   "start": "2026-12-07",
    "date": null
   },
   {
@@ -737,6 +762,39 @@
     "detail": "Walked a staff member through an operating system upgrade and confirmed remotely that the update completed successfully."
    },
    "v": 3
+  },
+  "resolved:43308": "2026-12-03",
+  "resolved:43385": "2026-12-03",
+  "resolved:43386": "2026-12-03",
+  "resolved:43384": "2026-12-03",
+  "inc:43308": {
+   "b": {
+    "headline": "Cleared up a mistaken equipment loan",
+    "detail": "Sorted out a mix-up that had left a staff member with a return to make."
+   },
+   "v": 3
+  },
+  "inc:43385": {
+   "b": {
+    "headline": "Set up a tablet with requested apps",
+    "detail": "Prepared a school iPad with a set of grade-level apps requested by a teacher and arranged pickup."
+   },
+   "v": 3
+  },
+  "inc:43386": {
+   "b": {
+    "headline": "Set up audio and display for an event",
+    "detail": "Prepared a microphone and projector screen in a meeting room ahead of a staff event, with wireless presenting enabled."
+   },
+   "v": 3
+  },
+  "inc:43384": {
+   "b": null,
+   "v": 3
+  },
+  "change:18": {
+   "h": "068cd7b97ca1",
+   "t": "Add Hebrew keyboard to loaner Macs, U.S. default"
   }
  }
 }
