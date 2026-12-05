@@ -1,9 +1,39 @@
 {
- "updated": "2026-12-04T05:10-06:00",
+ "updated": "2026-12-04T21:44-06:00",
  "incidents": {
   "days": 7,
-  "count": 40,
+  "count": 45,
   "log": [
+   {
+    "headline": "Avoided an unnecessary Chromebook replacement",
+    "detail": "Checked a student's Chromebook after a swap was arranged, found it working, and kept the existing device.",
+    "problem": null
+   },
+   {
+    "headline": "Restored a teacher's laptop after an update",
+    "detail": "Updated a staff member's Mac that had rejected their password, then returned it along with a loaner.",
+    "problem": null
+   },
+   {
+    "headline": "Repaired a Chromebook audio port issue",
+    "detail": "Cleared a jammed audio port on a student's Chromebook and managed the loaner device during the repair.",
+    "problem": null
+   },
+   {
+    "headline": "Loaned a cable to a teacher",
+    "detail": "Lent a staff member an audio cable from my office and confirmed its return once they were finished with it.",
+    "problem": null
+   },
+   {
+    "headline": "Lent a loaner laptop to a student",
+    "detail": "Issued a loaner device for the day while a student's own was unavailable, then checked it back in.",
+    "problem": null
+   },
+   {
+    "headline": "Fixed a repeating sign-in prompt",
+    "detail": "Traced it to a session problem on our side and worked through a fix remotely for a staff member.",
+    "problem": null
+   },
    {
     "headline": "Cleared up a mistaken equipment loan",
     "detail": "Sorted out a mix-up that had left a staff member with a return to make.",
@@ -228,18 +258,6 @@
    "date": null
   },
   {
-   "id": "CHG-7",
-   "title": "Upgrade six substitute loaner Macs to macOS 27",
-   "state": "in_progress",
-   "fixes": [],
-   "releases": [
-    "REL-2"
-   ],
-   "incidents": 0,
-   "start": "2026-11-23",
-   "date": null
-  },
-  {
    "id": "CHG-18",
    "title": "Add Hebrew keyboard to loaner Macs, U.S. default",
    "state": "scheduled",
@@ -252,6 +270,18 @@
   {
    "id": "CHG-8",
    "title": "Remove old local accounts from loaner devices",
+   "state": "planned",
+   "fixes": [],
+   "releases": [
+    "REL-2"
+   ],
+   "incidents": 0,
+   "start": "2026-11-23",
+   "date": null
+  },
+  {
+   "id": "CHG-7",
+   "title": "Upgrade six substitute loaner Macs to macOS 27",
    "state": "planned",
    "fixes": [],
    "releases": [
@@ -766,7 +796,6 @@
   "resolved:43308": "2026-12-03",
   "resolved:43385": "2026-12-03",
   "resolved:43386": "2026-12-03",
-  "resolved:43384": "2026-12-03",
   "inc:43308": {
    "b": {
     "headline": "Cleared up a mistaken equipment loan",
@@ -788,13 +817,57 @@
    },
    "v": 3
   },
-  "inc:43384": {
-   "b": null,
-   "v": 3
-  },
   "change:18": {
    "h": "068cd7b97ca1",
    "t": "Add Hebrew keyboard to loaner Macs, U.S. default"
+  },
+  "resolved:43341": "2026-12-04",
+  "resolved:43390": "2026-12-04",
+  "resolved:43307": "2026-12-04",
+  "resolved:43371": "2026-12-04",
+  "resolved:43361": "2026-12-04",
+  "resolved:43342": "2026-12-04",
+  "inc:43341": {
+   "b": {
+    "headline": "Avoided an unnecessary Chromebook replacement",
+    "detail": "Checked a student's Chromebook after a swap was arranged, found it working, and kept the existing device."
+   },
+   "v": 3
+  },
+  "inc:43390": {
+   "b": {
+    "headline": "Restored a teacher's laptop after an update",
+    "detail": "Updated a staff member's Mac that had rejected their password, then returned it along with a loaner."
+   },
+   "v": 3
+  },
+  "inc:43307": {
+   "b": {
+    "headline": "Repaired a Chromebook audio port issue",
+    "detail": "Cleared a jammed audio port on a student's Chromebook and managed the loaner device during the repair."
+   },
+   "v": 3
+  },
+  "inc:43371": {
+   "b": {
+    "headline": "Loaned a cable to a teacher",
+    "detail": "Lent a staff member an audio cable from my office and confirmed its return once they were finished with it."
+   },
+   "v": 3
+  },
+  "inc:43361": {
+   "b": {
+    "headline": "Lent a loaner laptop to a student",
+    "detail": "Issued a loaner device for the day while a student's own was unavailable, then checked it back in."
+   },
+   "v": 3
+  },
+  "inc:43342": {
+   "b": {
+    "headline": "Fixed a repeating sign-in prompt",
+    "detail": "Traced it to a session problem on our side and worked through a fix remotely for a staff member."
+   },
+   "v": 3
   }
  }
 }
