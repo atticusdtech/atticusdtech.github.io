@@ -1,252 +1,153 @@
 {
- "updated": "2026-12-04T21:44-06:00",
+ "updated": "2026-12-15T10:09-06:00",
  "incidents": {
   "days": 7,
-  "count": 45,
+  "count": 28,
   "log": [
    {
-    "headline": "Avoided an unnecessary Chromebook replacement",
-    "detail": "Checked a student's Chromebook after a swap was arranged, found it working, and kept the existing device.",
+    "headline": "Retired a broken loaner laptop and swapped in a replacement",
+    "detail": "Pulled a damaged loaner device from circulation, moved it to repair, and brought a replacement into the loaner pool.",
     "problem": null
    },
    {
-    "headline": "Restored a teacher's laptop after an update",
-    "detail": "Updated a staff member's Mac that had rejected their password, then returned it along with a loaner.",
+    "headline": "Swapped a student's broken Chromebook for a replacement",
+    "detail": "Handled a Chromebook with a faulty camera by issuing a loaner and then a replacement device, and checked the loaner back in.",
     "problem": null
    },
    {
-    "headline": "Repaired a Chromebook audio port issue",
-    "detail": "Cleared a jammed audio port on a student's Chromebook and managed the loaner device during the repair.",
+    "headline": "Repaired a student's Chromebook and swapped loaners",
+    "detail": "Repaired a student's Chromebook that died during sleep and provided a loaner while it was fixed.",
     "problem": null
    },
    {
-    "headline": "Loaned a cable to a teacher",
-    "detail": "Lent a staff member an audio cable from my office and confirmed its return once they were finished with it.",
+    "headline": "Repaired a damaged student Chromebook",
+    "detail": "Cleared a blocked headphone jack and returned the repaired device to its student.",
     "problem": null
    },
    {
-    "headline": "Lent a loaner laptop to a student",
-    "detail": "Issued a loaner device for the day while a student's own was unavailable, then checked it back in.",
+    "headline": "Set up audio and display for a school assembly",
+    "detail": "Prepared and tested wireless microphones and a presentation screen in a room ahead of an event, and coordinated the setup with the requester.",
     "problem": null
    },
    {
-    "headline": "Fixed a repeating sign-in prompt",
-    "detail": "Traced it to a session problem on our side and worked through a fix remotely for a staff member.",
+    "headline": "Opened library resource access for students",
+    "detail": "Checked a staff member's request for a public library website and opened one of its student resources.",
     "problem": null
    },
    {
-    "headline": "Cleared up a mistaken equipment loan",
-    "detail": "Sorted out a mix-up that had left a staff member with a return to make.",
+    "headline": "Cleared space for a laptop upgrade",
+    "detail": "Reviewed space options with the owner, cleared approved files, and completed a macOS upgrade during a loaner swap.",
     "problem": null
    },
    {
-    "headline": "Set up a tablet with requested apps",
-    "detail": "Prepared a school iPad with a set of grade-level apps requested by a teacher and arranged pickup.",
+    "headline": "Handled a loaner laptop request",
+    "detail": "Responded to a staff member's request for a loaner laptop for a week of interviews and meetings.",
     "problem": null
    },
    {
-    "headline": "Set up audio and display for an event",
-    "detail": "Prepared a microphone and projector screen in a meeting room ahead of a staff event, with wireless presenting enabled.",
+    "headline": "Replaced a classroom projector with a new one",
+    "detail": "Diagnosed a flickering projector image in a classroom and swapped in a new unit, then tested it with the room's streaming device.",
     "problem": null
    },
    {
-    "headline": "Managed a staff loaner laptop",
-    "detail": "Handled a loaner laptop for a staff member, from checkout through its return.",
+    "headline": "Restored a classroom projector after a failure",
+    "detail": "Got a projector working again and removed a temporary replacement from the room once the fix was confirmed.",
     "problem": null
    },
    {
-    "headline": "Fixed a recurring browser update pop-up",
-    "detail": "Found that an update prompt kept reappearing on a staff laptop and changed a setting so it stopped, while updates continue automatically.",
+    "headline": "Fixed a distorted projector image for a teacher",
+    "detail": "Adjusted the projected image in a classroom so it sat correctly on the screen again.",
     "problem": null
    },
    {
-    "headline": "Handled a broken Chromebook report",
-    "detail": "Arranged an in-person visit to look at the device.",
+    "headline": "Restored sign-in screen on a school laptop",
+    "detail": "Found an outdated sign-in component after a system upgrade and reset the Mac's login setup remotely.",
     "problem": null
    },
    {
-    "headline": "Replaced toner in a shared printer",
-    "detail": "Received a low-toner alert for a shared printer and replaced the cartridge so it was back in service.",
+    "headline": "Replaced a low toner cartridge in a printer",
+    "detail": "Received an automated low-toner alert for a shared color printer and swapped in a new cyan cartridge.",
     "problem": null
    },
    {
-    "headline": "Handled a low toner alert for shared printers",
-    "detail": "Checked a printer-monitoring alert about low toner and followed up on replacing the supplies.",
+    "headline": "Handled a printer supply request",
+    "detail": "Closed out a request from a teacher for printer toner.",
     "problem": null
    },
    {
-    "headline": "Reset a locked student account password",
-    "detail": "Helped a teacher regain access to a student's account by resetting its password.",
+    "headline": "Troubleshot a projector that wouldn't power on",
+    "detail": "Investigated a projector that beeped and would not fully start up for a staff member.",
     "problem": null
    },
    {
-    "headline": "Replaced a low toner cartridge on a color printer",
-    "detail": "Swapped a nearly empty yellow toner cartridge after a monitoring alert flagged the printer's supplies as running low.",
+    "headline": "Replaced a staff member's aging laptop",
+    "detail": "Moved their files to a new Mac, fixed a sign-in loop after migration, and set them up with a handoff.",
     "problem": null
    },
    {
-    "headline": "Cleared a remote-session notice from signage",
-    "detail": "Found that a remote-access tool was showing a banner on a hallway display during active sessions, and confirmed it cleared once they ended.",
+    "headline": "Flagged a low toner alert for a printer",
+    "detail": "Reviewed an automated supply alert for a color printer and confirmed the cartridge needed replacing.",
     "problem": null
    },
    {
-    "headline": "Cleared a leftover notice from a digital display",
-    "detail": "Found that a notice was appearing because of a remote connection, then ended the sessions so it would clear from the screen.",
+    "headline": "Restored audio recording on a student laptop",
+    "detail": "Fixed a microphone problem on a student device so recordings worked again.",
     "problem": null
    },
    {
-    "headline": "Repaired a student's Chromebook charging issue",
-    "detail": "Diagnosed a faulty charging port, provided a loaner during the repair, and returned the student's device.",
+    "headline": "Responded to a printer supply alert",
+    "detail": "Followed up on an automated alert that a shared printer was running low on toner.",
     "problem": null
    },
    {
-    "headline": "Helped a staff member with portal sign-in",
-    "detail": "Found their account wasn't active yet and arranged an in-person setup of their login credentials.",
+    "headline": "Fixed a slow laptop caused by low storage",
+    "detail": "Found that a laptop was running low on memory and storage, cleared temporary files remotely, and guided the user through freeing space.",
     "problem": null
    },
    {
-    "headline": "Fixed missing Google Classroom email notifications",
-    "detail": "Investigated why a user wasn't receiving Classroom notifications despite their settings and resolved the issue.",
+    "headline": "Repaired a broken device management link",
+    "detail": "Reset a Mac remotely to fix a broken management connection so it could re-enroll.",
     "problem": null
    },
    {
-    "headline": "Looked into missing Google Classroom email alerts",
-    "detail": "Reviewed a Google Classroom account where expected email notifications weren't arriving.",
+    "headline": "Swapped a teacher's old laptop for a new one",
+    "detail": "Set up a replacement laptop, moved the files over, and confirmed the swap with a staff member.",
     "problem": null
    },
    {
-    "headline": "Supported a student's loaner during a repair",
-    "detail": "Confirmed a device repair was still in progress and kept the loaner in use until the device was ready.",
+    "headline": "Replaced a damaged staff laptop after a spill",
+    "detail": "Swapped a staff member's water-damaged laptop for a loaner device while the original was repaired.",
     "problem": null
    },
    {
-    "headline": "Responded to a low toner alert",
-    "detail": "I reviewed an automated alert that a shared color printer was running low on toner.",
+    "headline": "Tracked a loaner laptop from issue to return",
+    "detail": "Managed a loaner device for a staff member, followed up on its return, and closed out the request once it came back.",
     "problem": null
    },
    {
-    "headline": "Fixed an email signature that wasn't showing on replies",
-    "detail": "Found that a mail app kept separate signature settings for new messages and replies, and updated the reply setting.",
+    "headline": "Set up a microphone for a school event",
+    "detail": "Arranged and tested a microphone in an auditorium ahead of a planning session for an event.",
     "problem": null
    },
    {
-    "headline": "Fixed a missing app on iPad",
-    "detail": "Found that apps were waiting for manual install and changed the setting so they installed automatically.",
-    "problem": null
-   },
-   {
-    "headline": "Confirmed a classroom web tool works for students",
-    "detail": "Checked that students can open an AI training website and upload files from Google Drive ahead of a class unit.",
-    "problem": null
-   },
-   {
-    "headline": "Tracked down a swapped loaner device",
-    "detail": "Recovered a loaner device that had been swapped out and confirmed all school equipment was accounted for.",
-    "problem": null
-   },
-   {
-    "headline": "Supported a student with a loaner laptop",
-    "detail": "Issued a loaner while a camera problem was being looked into, then collected it when it was returned.",
-    "problem": null
-   },
-   {
-    "headline": "Replaced a student's broken device",
-    "detail": "Covered a student with a loaner while their damaged device was repaired, then swapped in a replacement.",
-    "problem": null
-   },
-   {
-    "headline": "Swapped out a broken Chromebook for a student",
-    "detail": "Replaced a damaged loaner device with a spare and handled the return of the original.",
-    "problem": null
-   },
-   {
-    "headline": "Fixed a student loaner laptop issue",
-    "detail": "Traced it to an outdated system setting and swapped in a replacement device remotely.",
-    "problem": null
-   },
-   {
-    "headline": "Restored app storage on a shared iPad",
-    "detail": "Reset a shared classroom iPad so an art app would open again after a storage problem recurred.",
-    "problem": null
-   },
-   {
-    "headline": "Replaced a shared tablet short on storage",
-    "detail": "Traced a storage shortfall to a device's account settings and replaced it with a larger tablet.",
-    "problem": null
-   },
-   {
-    "headline": "Repaired a student's unresponsive Chromebook",
-    "detail": "Diagnosed the hardware problem, completed the repair, and coordinated the return of a loaner device.",
-    "problem": null
-   },
-   {
-    "headline": "Prepared a new staff laptop for setup",
-    "detail": "Prepared a laptop for a new staff member and had it ready for pickup.",
-    "problem": null
-   },
-   {
-    "headline": "Fixed a printer that was offline for a staff member",
-    "detail": "Found the printer itself was offline, not the laptop setup, and pointed the staff member to a working alternative.",
-    "problem": null
-   },
-   {
-    "headline": "Troubleshot a website login issue remotely",
-    "detail": "Walked a staff member through login steps and account checks to restore website access, all done remotely.",
-    "problem": null
-   },
-   {
-    "headline": "Fixed a looping sign-in prompt",
-    "detail": "Traced it to an app install location mismatch and restored sign-in with a path workaround.",
-    "problem": null
-   },
-   {
-    "headline": "Investigated login screen loss after upgrades",
-    "detail": "Traced a likely cause to major OS upgrades resetting a login setting, then checked devices remotely.",
-    "problem": null
-   },
-   {
-    "headline": "Diagnosed a charging fault on a laptop",
-    "detail": "Tested an intermittent charging fault that wouldn't reproduce, confirmed the battery was healthy, and returned the device.",
-    "problem": null
-   },
-   {
-    "headline": "Swapped out a student's failing Chromebook",
-    "detail": "Replaced a Chromebook that wouldn't turn on with a spare, then collected the temporary device.",
-    "problem": null
-   },
-   {
-    "headline": "Diagnosed a stalled self-service OS upgrade",
-    "detail": "Traced a hidden password prompt and a silent download failure behind a stalled self-service OS upgrade.",
-    "problem": null
-   },
-   {
-    "headline": "Upgraded a staff laptop to the latest macOS",
-    "detail": "Walked a staff member through an operating system upgrade and confirmed remotely that the update completed successfully.",
+    "headline": "Followed up on a returned loaner laptop",
+    "detail": "Followed up with a staff member on a loaner laptop and confirmed it had been returned.",
     "problem": null
    }
   ]
  },
- "problems": [
-  {
-   "id": "PRB-12",
-   "title": "Local admin password change failed on Macs",
-   "incidents": 1,
-   "changes": [
-    "CHG-11"
-   ],
-   "date": "2026-11-20"
-  },
-  {
-   "id": "PRB-11",
-   "title": "Printer policies point to nonexistent print queues",
-   "incidents": 6,
-   "changes": [
-    "CHG-10"
-   ],
-   "date": "2026-11-20"
-  }
- ],
+ "problems": [],
  "changes": [
+  {
+   "id": "CHG-22",
+   "title": "Jamf: retire NoMAD objects via Terraform",
+   "state": "in_progress",
+   "fixes": [],
+   "releases": [],
+   "incidents": 1,
+   "start": "2026-12-14",
+   "date": null
+  },
   {
    "id": "CHG-12",
    "title": "Stop recurring Chromebook bulk assignment",
@@ -258,9 +159,19 @@
    "date": null
   },
   {
+   "id": "CHG-20",
+   "title": "Update Chrome enrollment on student cart Macs",
+   "state": "planned",
+   "fixes": [],
+   "releases": [],
+   "incidents": 2,
+   "start": null,
+   "date": null
+  },
+  {
    "id": "CHG-18",
    "title": "Add Hebrew keyboard to loaner Macs, U.S. default",
-   "state": "scheduled",
+   "state": "planned",
    "fixes": [],
    "releases": [],
    "incidents": 0,
@@ -312,28 +223,14 @@
    "date": null
   },
   {
-   "id": "CHG-11",
-   "title": "Replace policy with in-place LA password change",
+   "id": "CHG-19",
+   "title": "Jamf: set department to Student Computers",
    "state": "completed",
-   "fixes": [
-    "PRB-12"
-   ],
+   "fixes": [],
    "releases": [],
-   "incidents": 1,
-   "start": "2026-11-04",
-   "date": "2026-11-20"
-  },
-  {
-   "id": "CHG-10",
-   "title": "Move Self Service printer policies to Jamf printer objects",
-   "state": "completed",
-   "fixes": [
-    "PRB-11"
-   ],
-   "releases": [],
-   "incidents": 2,
-   "start": "2026-10-29",
-   "date": "2026-11-20"
+   "incidents": 0,
+   "start": "2026-12-08",
+   "date": "2026-12-08"
   },
   {
    "id": "CHG-16",
@@ -343,7 +240,17 @@
    "releases": [],
    "incidents": 1,
    "start": "2026-12-01",
-   "date": "2026-12-01"
+   "date": "2026-12-08"
+  },
+  {
+   "id": "CHG-21",
+   "title": "Re-enroll unmanaged device in Jamf",
+   "state": "completed",
+   "fixes": [],
+   "releases": [],
+   "incidents": 1,
+   "start": "2026-12-08",
+   "date": "2026-12-09"
   }
  ],
  "releases": [
@@ -439,435 +346,261 @@
    "h": "a18da7a224db",
    "t": null
   },
-  "resolved:43365": "2026-12-01",
-  "resolved:43362": "2026-12-01",
-  "resolved:43354": "2026-12-01",
-  "resolved:43353": "2026-12-02",
-  "resolved:43352": "2026-12-01",
-  "resolved:43344": "2026-11-30",
-  "resolved:43340": "2026-11-30",
-  "resolved:43338": "2026-12-01",
-  "resolved:43331": "2026-11-23",
-  "resolved:43329": "2026-11-30",
-  "resolved:43327": "2026-11-23",
-  "resolved:43319": "2026-11-24",
-  "resolved:43315": "2026-11-23",
-  "resolved:43312": "2026-11-20",
-  "resolved:43311": "2026-11-30",
-  "resolved:43304": "2026-11-20",
-  "resolved:43302": "2026-11-20",
-  "resolved:43301": "2026-11-20",
-  "resolved:43300": "2026-11-20",
-  "resolved:43296": "2026-11-19",
-  "resolved:43293": "2026-11-19",
-  "resolved:43292": "2026-11-19",
-  "resolved:43285": "2026-11-19",
-  "resolved:43281": "2026-12-01",
-  "resolved:43278": "2026-12-02",
-  "resolved:43265": "2026-11-17",
-  "resolved:43263": "2026-11-17",
-  "resolved:43249": "2026-11-16",
-  "resolved:43247": "2026-11-16",
-  "resolved:43238": "2026-11-16",
-  "resolved:43226": "2026-11-13",
-  "resolved:43223": "2026-11-13",
-  "resolved:43217": "2026-11-12",
-  "resolved:43216": "2026-11-13",
-  "resolved:43214": "2026-11-13",
-  "resolved:43209": "2026-11-12",
-  "resolved:43207": "2026-11-12",
-  "resolved:43206": "2026-11-12",
-  "resolved:43200": "2026-11-11",
-  "resolved:43199": "2026-11-11",
-  "resolved:43198": "2026-11-11",
-  "resolved:43197": "2026-11-11",
-  "resolved:43196": "2026-11-11",
-  "resolved:43190": "2026-11-11",
-  "resolved:43183": "2026-11-19",
-  "resolved:43182": "2026-11-13",
-  "resolved:43181": "2026-11-11",
-  "resolved:43180": "2026-11-11",
-  "resolved:43179": "2026-11-11",
-  "resolved:43178": "2026-11-11",
-  "resolved:43169": "2026-11-10",
-  "resolved:43165": "2026-11-10",
-  "resolved:43164": "2026-11-13",
-  "resolved:43158": "2026-11-10",
-  "resolved:43157": "2026-11-09",
-  "resolved:43150": "2026-11-10",
-  "resolved:43143": "2026-11-06",
-  "resolved:43141": "2026-11-12",
-  "resolved:43129": "2026-11-06",
-  "resolved:43127": "2026-11-05",
-  "resolved:43120": "2026-11-06",
-  "resolved:43101": "2026-11-10",
-  "resolved:43099": "2026-11-05",
-  "resolved:43094": "2026-11-04",
-  "resolved:43088": "2026-11-03",
-  "resolved:43085": "2026-11-05",
-  "resolved:43080": "2026-11-05",
-  "resolved:43077": "2026-11-05",
-  "resolved:43076": "2026-11-04",
-  "resolved:43067": "2026-11-05",
-  "resolved:43052": "2026-11-05",
-  "resolved:43033": "2026-11-05",
-  "resolved:43026": "2026-11-05",
-  "resolved:43021": "2026-11-05",
-  "resolved:43019": "2026-11-05",
-  "resolved:43017": "2026-11-05",
-  "resolved:43016": "2026-11-06",
-  "resolved:43009": "2026-11-05",
-  "resolved:43006": "2026-11-05",
-  "resolved:43005": "2026-11-05",
-  "resolved:43004": "2026-11-05",
-  "resolved:42996": "2026-11-05",
-  "resolved:42995": "2026-11-05",
-  "resolved:42993": "2026-11-05",
-  "resolved:42992": "2026-11-05",
-  "resolved:42986": "2026-11-05",
-  "resolved:42982": "2026-11-05",
-  "resolved:42975": "2026-11-05",
-  "resolved:42974": "2026-11-05",
-  "resolved:42971": "2026-11-05",
-  "resolved:42956": "2026-11-05",
-  "resolved:43184": "2026-12-02",
-  "resolved:43244": "2026-12-01",
-  "resolved:43248": "2026-12-01",
-  "resolved:43279": "2026-12-01",
-  "resolved:43359": "2026-12-01",
-  "resolved:43360": "2026-12-01",
-  "resolved:43228": "2026-12-01",
-  "resolved:43154": "2026-11-10",
-  "resolved:43317": "2026-11-30",
-  "resolved:43119": "2026-11-30",
-  "resolved:43266": "2026-11-30",
-  "resolved:43161": "2026-11-30",
-  "resolved:43290": "2026-11-30",
-  "resolved:43369": "2026-12-02",
-  "inc:43369": {
-   "b": {
-    "headline": "Managed a staff loaner laptop",
-    "detail": "Handled a loaner laptop for a staff member, from checkout through its return."
-   },
-   "v": 3
-  },
-  "inc:43353": {
-   "b": {
-    "headline": "Fixed a recurring browser update pop-up",
-    "detail": "Found that an update prompt kept reappearing on a staff laptop and changed a setting so it stopped, while updates continue automatically."
-   },
-   "v": 3
-  },
-  "inc:43278": {
-   "b": {
-    "headline": "Handled a broken Chromebook report",
-    "detail": "Arranged an in-person visit to look at the device."
-   },
-   "v": 3
-  },
-  "inc:43031": {
-   "b": {
-    "headline": "Replaced toner in a shared printer",
-    "detail": "Received a low-toner alert for a shared printer and replaced the cartridge so it was back in service."
-   },
-   "v": 3
-  },
-  "inc:43022": {
-   "b": {
-    "headline": "Handled a low toner alert for shared printers",
-    "detail": "Checked a printer-monitoring alert about low toner and followed up on replacing the supplies."
-   },
-   "v": 3
-  },
-  "inc:42972": {
-   "b": {
-    "headline": "Reset a locked student account password",
-    "detail": "Helped a teacher regain access to a student's account by resetting its password."
-   },
-   "v": 3
-  },
-  "inc:42970": {
-   "b": {
-    "headline": "Replaced a low toner cartridge on a color printer",
-    "detail": "Swapped a nearly empty yellow toner cartridge after a monitoring alert flagged the printer's supplies as running low."
-   },
-   "v": 3
-  },
-  "inc:42828": {
-   "b": {
-    "headline": "Cleared a remote-session notice from signage",
-    "detail": "Found that a remote-access tool was showing a banner on a hallway display during active sessions, and confirmed it cleared once they ended."
-   },
-   "v": 3
-  },
-  "inc:42791": {
-   "b": {
-    "headline": "Cleared a leftover notice from a digital display",
-    "detail": "Found that a notice was appearing because of a remote connection, then ended the sessions so it would clear from the screen."
-   },
-   "v": 3
-  },
-  "inc:43184": {
-   "b": {
-    "headline": "Repaired a student's Chromebook charging issue",
-    "detail": "Diagnosed a faulty charging port, provided a loaner during the repair, and returned the student's device."
-   },
-   "v": 3
-  },
-  "inc:43234": {
-   "b": {
-    "headline": "Helped a staff member with portal sign-in",
-    "detail": "Found their account wasn't active yet and arranged an in-person setup of their login credentials."
-   },
-   "v": 3
-  },
-  "inc:43195": {
-   "b": {
-    "headline": "Fixed missing Google Classroom email notifications",
-    "detail": "Investigated why a user wasn't receiving Classroom notifications despite their settings and resolved the issue."
-   },
-   "v": 3
-  },
-  "inc:43194": {
-   "b": {
-    "headline": "Looked into missing Google Classroom email alerts",
-    "detail": "Reviewed a Google Classroom account where expected email notifications weren't arriving."
-   },
-   "v": 3
-  },
-  "inc:43144": {
-   "b": {
-    "headline": "Supported a student's loaner during a repair",
-    "detail": "Confirmed a device repair was still in progress and kept the loaner in use until the device was ready."
-   },
-   "v": 3
-  },
-  "inc:43365": {
-   "b": null,
-   "v": 3
-  },
-  "inc:43362": {
-   "b": {
-    "headline": "Responded to a low toner alert",
-    "detail": "I reviewed an automated alert that a shared color printer was running low on toner."
-   },
-   "v": 3
-  },
-  "inc:43354": {
-   "b": {
-    "headline": "Fixed an email signature that wasn't showing on replies",
-    "detail": "Found that a mail app kept separate signature settings for new messages and replies, and updated the reply setting."
-   },
-   "v": 3
-  },
-  "inc:43352": {
-   "b": {
-    "headline": "Fixed a missing app on iPad",
-    "detail": "Found that apps were waiting for manual install and changed the setting so they installed automatically."
-   },
-   "v": 3
-  },
-  "inc:43338": {
-   "b": {
-    "headline": "Confirmed a classroom web tool works for students",
-    "detail": "Checked that students can open an AI training website and upload files from Google Drive ahead of a class unit."
-   },
-   "v": 3
-  },
-  "inc:43281": {
-   "b": {
-    "headline": "Tracked down a swapped loaner device",
-    "detail": "Recovered a loaner device that had been swapped out and confirmed all school equipment was accounted for."
-   },
-   "v": 3
-  },
-  "inc:43244": {
-   "b": {
-    "headline": "Supported a student with a loaner laptop",
-    "detail": "Issued a loaner while a camera problem was being looked into, then collected it when it was returned."
-   },
-   "v": 3
-  },
-  "inc:43248": {
-   "b": {
-    "headline": "Replaced a student's broken device",
-    "detail": "Covered a student with a loaner while their damaged device was repaired, then swapped in a replacement."
-   },
-   "v": 3
-  },
-  "inc:43279": {
-   "b": {
-    "headline": "Swapped out a broken Chromebook for a student",
-    "detail": "Replaced a damaged loaner device with a spare and handled the return of the original."
-   },
-   "v": 3
-  },
-  "inc:43359": {
-   "b": {
-    "headline": "Fixed a student loaner laptop issue",
-    "detail": "Traced it to an outdated system setting and swapped in a replacement device remotely."
-   },
-   "v": 3
-  },
-  "inc:43360": {
-   "b": {
-    "headline": "Restored app storage on a shared iPad",
-    "detail": "Reset a shared classroom iPad so an art app would open again after a storage problem recurred."
-   },
-   "v": 3
-  },
-  "inc:42994": {
-   "b": {
-    "headline": "Replaced a shared tablet short on storage",
-    "detail": "Traced a storage shortfall to a device's account settings and replaced it with a larger tablet."
-   },
-   "v": 3
-  },
-  "inc:43228": {
-   "b": {
-    "headline": "Repaired a student's unresponsive Chromebook",
-    "detail": "Diagnosed the hardware problem, completed the repair, and coordinated the return of a loaner device."
-   },
-   "v": 3
-  },
-  "inc:43344": {
-   "b": {
-    "headline": "Prepared a new staff laptop for setup",
-    "detail": "Prepared a laptop for a new staff member and had it ready for pickup."
-   },
-   "v": 3
-  },
-  "inc:43340": {
-   "b": {
-    "headline": "Fixed a printer that was offline for a staff member",
-    "detail": "Found the printer itself was offline, not the laptop setup, and pointed the staff member to a working alternative."
-   },
-   "v": 3
-  },
-  "inc:43329": {
-   "b": {
-    "headline": "Troubleshot a website login issue remotely",
-    "detail": "Walked a staff member through login steps and account checks to restore website access, all done remotely."
-   },
-   "v": 3
-  },
-  "inc:43311": {
-   "b": {
-    "headline": "Fixed a looping sign-in prompt",
-    "detail": "Traced it to an app install location mismatch and restored sign-in with a path workaround."
-   },
-   "v": 3
-  },
-  "inc:43317": {
-   "b": {
-    "headline": "Investigated login screen loss after upgrades",
-    "detail": "Traced a likely cause to major OS upgrades resetting a login setting, then checked devices remotely."
-   },
-   "v": 3
-  },
-  "inc:43119": {
-   "b": {
-    "headline": "Diagnosed a charging fault on a laptop",
-    "detail": "Tested an intermittent charging fault that wouldn't reproduce, confirmed the battery was healthy, and returned the device."
-   },
-   "v": 3
-  },
-  "inc:43266": {
-   "b": {
-    "headline": "Swapped out a student's failing Chromebook",
-    "detail": "Replaced a Chromebook that wouldn't turn on with a spare, then collected the temporary device."
-   },
-   "v": 3
-  },
-  "inc:43161": {
-   "b": {
-    "headline": "Diagnosed a stalled self-service OS upgrade",
-    "detail": "Traced a hidden password prompt and a silent download failure behind a stalled self-service OS upgrade."
-   },
-   "v": 3
-  },
-  "inc:43290": {
-   "b": {
-    "headline": "Upgraded a staff laptop to the latest macOS",
-    "detail": "Walked a staff member through an operating system upgrade and confirmed remotely that the update completed successfully."
-   },
-   "v": 3
-  },
-  "resolved:43308": "2026-12-03",
-  "resolved:43385": "2026-12-03",
-  "resolved:43386": "2026-12-03",
-  "inc:43308": {
-   "b": {
-    "headline": "Cleared up a mistaken equipment loan",
-    "detail": "Sorted out a mix-up that had left a staff member with a return to make."
-   },
-   "v": 3
-  },
-  "inc:43385": {
-   "b": {
-    "headline": "Set up a tablet with requested apps",
-    "detail": "Prepared a school iPad with a set of grade-level apps requested by a teacher and arranged pickup."
-   },
-   "v": 3
-  },
-  "inc:43386": {
-   "b": {
-    "headline": "Set up audio and display for an event",
-    "detail": "Prepared a microphone and projector screen in a meeting room ahead of a staff event, with wireless presenting enabled."
-   },
-   "v": 3
-  },
   "change:18": {
    "h": "068cd7b97ca1",
    "t": "Add Hebrew keyboard to loaner Macs, U.S. default"
   },
-  "resolved:43341": "2026-12-04",
-  "resolved:43390": "2026-12-04",
-  "resolved:43307": "2026-12-04",
-  "resolved:43371": "2026-12-04",
-  "resolved:43361": "2026-12-04",
   "resolved:43342": "2026-12-04",
-  "inc:43341": {
-   "b": {
-    "headline": "Avoided an unnecessary Chromebook replacement",
-    "detail": "Checked a student's Chromebook after a swap was arranged, found it working, and kept the existing device."
-   },
-   "v": 3
-  },
-  "inc:43390": {
-   "b": {
-    "headline": "Restored a teacher's laptop after an update",
-    "detail": "Updated a staff member's Mac that had rejected their password, then returned it along with a loaner."
-   },
-   "v": 3
-  },
-  "inc:43307": {
-   "b": {
-    "headline": "Repaired a Chromebook audio port issue",
-    "detail": "Cleared a jammed audio port on a student's Chromebook and managed the loaner device during the repair."
-   },
-   "v": 3
-  },
-  "inc:43371": {
-   "b": {
-    "headline": "Loaned a cable to a teacher",
-    "detail": "Lent a staff member an audio cable from my office and confirmed its return once they were finished with it."
-   },
-   "v": 3
-  },
-  "inc:43361": {
-   "b": {
-    "headline": "Lent a loaner laptop to a student",
-    "detail": "Issued a loaner device for the day while a student's own was unavailable, then checked it back in."
-   },
-   "v": 3
-  },
   "inc:43342": {
    "b": {
     "headline": "Fixed a repeating sign-in prompt",
     "detail": "Traced it to a session problem on our side and worked through a fix remotely for a staff member."
    },
    "v": 3
+  },
+  "resolved:43476": "2026-12-15",
+  "resolved:43437": "2026-12-15",
+  "resolved:43393": "2026-12-15",
+  "resolved:43295": "2026-12-14",
+  "resolved:43394": "2026-12-14",
+  "resolved:43426": "2026-12-14",
+  "resolved:43298": "2026-12-14",
+  "resolved:43432": "2026-12-14",
+  "resolved:43440": "2026-12-14",
+  "resolved:43446": "2026-12-11",
+  "resolved:43438": "2026-12-11",
+  "resolved:43462": "2026-12-11",
+  "resolved:43464": "2026-12-11",
+  "resolved:43463": "2026-12-11",
+  "resolved:43456": "2026-12-11",
+  "resolved:43405": "2026-12-10",
+  "resolved:43455": "2026-12-10",
+  "resolved:43441": "2026-12-10",
+  "resolved:43444": "2026-12-10",
+  "resolved:43439": "2026-12-09",
+  "resolved:43434": "2026-12-09",
+  "resolved:43433": "2026-12-09",
+  "resolved:43387": "2026-12-09",
+  "resolved:43418": "2026-12-09",
+  "resolved:43357": "2026-12-09",
+  "resolved:43430": "2026-12-09",
+  "resolved:43348": "2026-12-09",
+  "resolved:43427": "2026-12-08",
+  "resolved:43428": "2026-12-08",
+  "resolved:43270": "2026-12-08",
+  "resolved:43423": "2026-12-08",
+  "resolved:43410": "2026-12-08",
+  "resolved:43422": "2026-12-08",
+  "resolved:43412": "2026-12-08",
+  "resolved:43416": "2026-12-08",
+  "resolved:43404": "2026-12-07",
+  "resolved:43409": "2026-12-07",
+  "resolved:43384": "2026-12-07",
+  "inc:43476": {
+   "b": {
+    "headline": "Retired a broken loaner laptop and swapped in a replacement",
+    "detail": "Pulled a damaged loaner device from circulation, moved it to repair, and brought a replacement into the loaner pool."
+   },
+   "v": 3
+  },
+  "inc:43437": {
+   "b": {
+    "headline": "Swapped a student's broken Chromebook for a replacement",
+    "detail": "Handled a Chromebook with a faulty camera by issuing a loaner and then a replacement device, and checked the loaner back in."
+   },
+   "v": 3
+  },
+  "inc:43393": {
+   "b": {
+    "headline": "Repaired a student's Chromebook and swapped loaners",
+    "detail": "Repaired a student's Chromebook that died during sleep and provided a loaner while it was fixed."
+   },
+   "v": 3
+  },
+  "inc:43295": {
+   "b": {
+    "headline": "Repaired a damaged student Chromebook",
+    "detail": "Cleared a blocked headphone jack and returned the repaired device to its student."
+   },
+   "v": 3
+  },
+  "inc:43394": {
+   "b": {
+    "headline": "Set up audio and display for a school assembly",
+    "detail": "Prepared and tested wireless microphones and a presentation screen in a room ahead of an event, and coordinated the setup with the requester."
+   },
+   "v": 3
+  },
+  "inc:43426": {
+   "b": {
+    "headline": "Opened library resource access for students",
+    "detail": "Checked a staff member's request for a public library website and opened one of its student resources."
+   },
+   "v": 3
+  },
+  "inc:43298": {
+   "b": {
+    "headline": "Cleared space for a laptop upgrade",
+    "detail": "Reviewed space options with the owner, cleared approved files, and completed a macOS upgrade during a loaner swap."
+   },
+   "v": 3
+  },
+  "inc:43432": {
+   "b": {
+    "headline": "Handled a loaner laptop request",
+    "detail": "Responded to a staff member's request for a loaner laptop for a week of interviews and meetings."
+   },
+   "v": 3
+  },
+  "inc:43440": {
+   "b": {
+    "headline": "Replaced a classroom projector with a new one",
+    "detail": "Diagnosed a flickering projector image in a classroom and swapped in a new unit, then tested it with the room's streaming device."
+   },
+   "v": 3
+  },
+  "inc:43446": {
+   "b": {
+    "headline": "Restored a classroom projector after a failure",
+    "detail": "Got a projector working again and removed a temporary replacement from the room once the fix was confirmed."
+   },
+   "v": 3
+  },
+  "inc:43438": {
+   "b": null,
+   "v": 3
+  },
+  "inc:43462": {
+   "b": {
+    "headline": "Fixed a distorted projector image for a teacher",
+    "detail": "Adjusted the projected image in a classroom so it sat correctly on the screen again."
+   },
+   "v": 3
+  },
+  "inc:43464": {
+   "b": {
+    "headline": "Restored sign-in screen on a school laptop",
+    "detail": "Found an outdated sign-in component after a system upgrade and reset the Mac's login setup remotely."
+   },
+   "v": 3
+  },
+  "inc:43463": {
+   "b": {
+    "headline": "Replaced a low toner cartridge in a printer",
+    "detail": "Received an automated low-toner alert for a shared color printer and swapped in a new cyan cartridge."
+   },
+   "v": 3
+  },
+  "inc:43456": {
+   "b": {
+    "headline": "Handled a printer supply request",
+    "detail": "Closed out a request from a teacher for printer toner."
+   },
+   "v": 3
+  },
+  "inc:43452": {
+   "b": {
+    "headline": "Troubleshot a projector that wouldn't power on",
+    "detail": "Investigated a projector that beeped and would not fully start up for a staff member."
+   },
+   "v": 3
+  },
+  "inc:43405": {
+   "b": {
+    "headline": "Replaced a staff member's aging laptop",
+    "detail": "Moved their files to a new Mac, fixed a sign-in loop after migration, and set them up with a handoff."
+   },
+   "v": 3
+  },
+  "inc:43455": {
+   "b": {
+    "headline": "Flagged a low toner alert for a printer",
+    "detail": "Reviewed an automated supply alert for a color printer and confirmed the cartridge needed replacing."
+   },
+   "v": 3
+  },
+  "inc:43441": {
+   "b": {
+    "headline": "Restored audio recording on a student laptop",
+    "detail": "Fixed a microphone problem on a student device so recordings worked again."
+   },
+   "v": 3
+  },
+  "inc:43444": {
+   "b": null,
+   "v": 3
+  },
+  "inc:43439": {
+   "b": {
+    "headline": "Responded to a printer supply alert",
+    "detail": "Followed up on an automated alert that a shared printer was running low on toner."
+   },
+   "v": 3
+  },
+  "inc:43434": {
+   "b": {
+    "headline": "Fixed a slow laptop caused by low storage",
+    "detail": "Found that a laptop was running low on memory and storage, cleared temporary files remotely, and guided the user through freeing space."
+   },
+   "v": 3
+  },
+  "inc:43433": {
+   "b": {
+    "headline": "Repaired a broken device management link",
+    "detail": "Reset a Mac remotely to fix a broken management connection so it could re-enroll."
+   },
+   "v": 3
+  },
+  "inc:43387": {
+   "b": {
+    "headline": "Swapped a teacher's old laptop for a new one",
+    "detail": "Set up a replacement laptop, moved the files over, and confirmed the swap with a staff member."
+   },
+   "v": 3
+  },
+  "inc:43418": {
+   "b": {
+    "headline": "Replaced a damaged staff laptop after a spill",
+    "detail": "Swapped a staff member's water-damaged laptop for a loaner device while the original was repaired."
+   },
+   "v": 3
+  },
+  "inc:43357": {
+   "b": {
+    "headline": "Tracked a loaner laptop from issue to return",
+    "detail": "Managed a loaner device for a staff member, followed up on its return, and closed out the request once it came back."
+   },
+   "v": 3
+  },
+  "inc:43430": {
+   "b": {
+    "headline": "Set up a microphone for a school event",
+    "detail": "Arranged and tested a microphone in an auditorium ahead of a planning session for an event."
+   },
+   "v": 3
+  },
+  "inc:43348": {
+   "b": {
+    "headline": "Followed up on a returned loaner laptop",
+    "detail": "Followed up with a staff member on a loaner laptop and confirmed it had been returned."
+   },
+   "v": 3
+  },
+  "change:22": {
+   "h": "d8c6d03193ff",
+   "t": "Jamf: retire NoMAD objects via Terraform"
+  },
+  "change:21": {
+   "h": "f3bfad5e7f66",
+   "t": "Re-enroll unmanaged device in Jamf"
+  },
+  "change:20": {
+   "h": "19a017359d8b",
+   "t": "Update Chrome enrollment on student cart Macs"
+  },
+  "change:19": {
+   "h": "af4dbde2c59b",
+   "t": "Jamf: set department to Student Computers"
   }
  }
 }
