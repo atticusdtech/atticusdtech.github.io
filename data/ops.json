@@ -1,9 +1,49 @@
 {
- "updated": "2026-12-15T10:09-06:00",
+ "updated": "2026-12-16T03:55-06:00",
  "incidents": {
   "days": 7,
   "count": 28,
   "log": [
+   {
+    "headline": "Added a staff member to Google Groups",
+    "detail": "Confirmed the right group with the requester, then added the account to each one, including a chat space.",
+    "problem": null
+   },
+   {
+    "headline": "Repaired a damaged laptop hinge for a student",
+    "detail": "Replaced a student's loaner laptop after a hinge wire came loose, coordinating the swap and return in person.",
+    "problem": null
+   },
+   {
+    "headline": "Fixed a web filter loop on a school Chromebook",
+    "detail": "Found a pending system update had left a web filter stuck and restarted the device to apply it, restoring normal browsing.",
+    "problem": null
+   },
+   {
+    "headline": "Upgraded a staff laptop to the latest macOS",
+    "detail": "Cleared out leftover installer files to free disk space, then completed the upgrade for the staff member.",
+    "problem": null
+   },
+   {
+    "headline": "Enabled screen sharing for a video meeting",
+    "detail": "Changed a video meeting setting so an outside presenter could share their screen with a class.",
+    "problem": null
+   },
+   {
+    "headline": "Explained a stale email autocomplete name",
+    "detail": "Found that an autocomplete name was saved in a user's own email contacts and showed how to clear it.",
+    "problem": null
+   },
+   {
+    "headline": "Repaired a student's Chromebook display",
+    "detail": "Repaired a display connection fault on a student's Chromebook while they used a loaner.",
+    "problem": null
+   },
+   {
+    "headline": "Replaced a damaged loaner laptop",
+    "detail": "Pulled a hinge-damaged loaner from circulation and swapped in a replacement unit for the user.",
+    "problem": null
+   },
    {
     "headline": "Retired a broken loaner laptop and swapped in a replacement",
     "detail": "Pulled a damaged loaner device from circulation, moved it to repair, and brought a replacement into the loaner pool.",
@@ -93,46 +133,6 @@
     "headline": "Restored audio recording on a student laptop",
     "detail": "Fixed a microphone problem on a student device so recordings worked again.",
     "problem": null
-   },
-   {
-    "headline": "Responded to a printer supply alert",
-    "detail": "Followed up on an automated alert that a shared printer was running low on toner.",
-    "problem": null
-   },
-   {
-    "headline": "Fixed a slow laptop caused by low storage",
-    "detail": "Found that a laptop was running low on memory and storage, cleared temporary files remotely, and guided the user through freeing space.",
-    "problem": null
-   },
-   {
-    "headline": "Repaired a broken device management link",
-    "detail": "Reset a Mac remotely to fix a broken management connection so it could re-enroll.",
-    "problem": null
-   },
-   {
-    "headline": "Swapped a teacher's old laptop for a new one",
-    "detail": "Set up a replacement laptop, moved the files over, and confirmed the swap with a staff member.",
-    "problem": null
-   },
-   {
-    "headline": "Replaced a damaged staff laptop after a spill",
-    "detail": "Swapped a staff member's water-damaged laptop for a loaner device while the original was repaired.",
-    "problem": null
-   },
-   {
-    "headline": "Tracked a loaner laptop from issue to return",
-    "detail": "Managed a loaner device for a staff member, followed up on its return, and closed out the request once it came back.",
-    "problem": null
-   },
-   {
-    "headline": "Set up a microphone for a school event",
-    "detail": "Arranged and tested a microphone in an auditorium ahead of a planning session for an event.",
-    "problem": null
-   },
-   {
-    "headline": "Followed up on a returned loaner laptop",
-    "detail": "Followed up with a staff member on a loaner laptop and confirmed it had been returned.",
-    "problem": null
    }
   ]
  },
@@ -156,6 +156,16 @@
    "releases": [],
    "incidents": 0,
    "start": "2026-11-23",
+   "date": null
+  },
+  {
+   "id": "CHG-23",
+   "title": "Jamf: retire cart stay-awake policies",
+   "state": "scheduled",
+   "fixes": [],
+   "releases": [],
+   "incidents": 0,
+   "start": "2026-12-16",
    "date": null
   },
   {
@@ -393,9 +403,6 @@
   "resolved:43422": "2026-12-08",
   "resolved:43412": "2026-12-08",
   "resolved:43416": "2026-12-08",
-  "resolved:43404": "2026-12-07",
-  "resolved:43409": "2026-12-07",
-  "resolved:43384": "2026-12-07",
   "inc:43476": {
    "b": {
     "headline": "Retired a broken loaner laptop and swapped in a replacement",
@@ -601,6 +608,74 @@
   "change:19": {
    "h": "af4dbde2c59b",
    "t": "Jamf: set department to Student Computers"
+  },
+  "resolved:43484": "2026-12-15",
+  "resolved:43291": "2026-12-15",
+  "resolved:43486": "2026-12-15",
+  "resolved:43297": "2026-12-15",
+  "resolved:43483": "2026-12-15",
+  "resolved:43482": "2026-12-15",
+  "resolved:43475": "2026-12-15",
+  "resolved:43461": "2026-12-15",
+  "inc:43484": {
+   "b": {
+    "headline": "Added a staff member to Google Groups",
+    "detail": "Confirmed the right group with the requester, then added the account to each one, including a chat space."
+   },
+   "v": 3
+  },
+  "inc:43291": {
+   "b": {
+    "headline": "Repaired a damaged laptop hinge for a student",
+    "detail": "Replaced a student's loaner laptop after a hinge wire came loose, coordinating the swap and return in person."
+   },
+   "v": 3
+  },
+  "inc:43486": {
+   "b": {
+    "headline": "Fixed a web filter loop on a school Chromebook",
+    "detail": "Found a pending system update had left a web filter stuck and restarted the device to apply it, restoring normal browsing."
+   },
+   "v": 3
+  },
+  "inc:43297": {
+   "b": {
+    "headline": "Upgraded a staff laptop to the latest macOS",
+    "detail": "Cleared out leftover installer files to free disk space, then completed the upgrade for the staff member."
+   },
+   "v": 3
+  },
+  "inc:43483": {
+   "b": {
+    "headline": "Enabled screen sharing for a video meeting",
+    "detail": "Changed a video meeting setting so an outside presenter could share their screen with a class."
+   },
+   "v": 3
+  },
+  "inc:43482": {
+   "b": {
+    "headline": "Explained a stale email autocomplete name",
+    "detail": "Found that an autocomplete name was saved in a user's own email contacts and showed how to clear it."
+   },
+   "v": 3
+  },
+  "inc:43475": {
+   "b": {
+    "headline": "Repaired a student's Chromebook display",
+    "detail": "Repaired a display connection fault on a student's Chromebook while they used a loaner."
+   },
+   "v": 3
+  },
+  "inc:43461": {
+   "b": {
+    "headline": "Replaced a damaged loaner laptop",
+    "detail": "Pulled a hinge-damaged loaner from circulation and swapped in a replacement unit for the user."
+   },
+   "v": 3
+  },
+  "change:23": {
+   "h": "e4fe0f719b9e",
+   "t": "Jamf: retire cart stay-awake policies"
   }
  }
 }
