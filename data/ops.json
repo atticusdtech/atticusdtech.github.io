@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16T03:55-06:00",
+ "updated": "2026-12-16T20:39-06:00",
  "incidents": {
   "days": 7,
-  "count": 28,
+  "count": 29,
   "log": [
    {
     "headline": "Added a staff member to Google Groups",
@@ -139,6 +139,16 @@
  "problems": [],
  "changes": [
   {
+   "id": "CHG-23",
+   "title": "Jamf: retire cart stay-awake policies",
+   "state": "in_progress",
+   "fixes": [],
+   "releases": [],
+   "incidents": 0,
+   "start": "2026-12-16",
+   "date": null
+  },
+  {
    "id": "CHG-22",
    "title": "Jamf: retire NoMAD objects via Terraform",
    "state": "in_progress",
@@ -156,16 +166,6 @@
    "releases": [],
    "incidents": 0,
    "start": "2026-11-23",
-   "date": null
-  },
-  {
-   "id": "CHG-23",
-   "title": "Jamf: retire cart stay-awake policies",
-   "state": "scheduled",
-   "fixes": [],
-   "releases": [],
-   "incidents": 0,
-   "start": "2026-12-16",
    "date": null
   },
   {
@@ -676,6 +676,11 @@
   "change:23": {
    "h": "e4fe0f719b9e",
    "t": "Jamf: retire cart stay-awake policies"
+  },
+  "resolved:43491": "2026-12-16",
+  "inc:43491": {
+   "b": null,
+   "v": 3
   }
  }
 }
