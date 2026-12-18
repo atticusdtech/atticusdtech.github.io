@@ -1,9 +1,34 @@
 {
- "updated": "2026-12-16T20:39-06:00",
+ "updated": "2026-12-17T19:38-06:00",
  "incidents": {
   "days": 7,
-  "count": 29,
+  "count": 30,
   "log": [
+   {
+    "headline": "Diagnosed a faint printer on campus",
+    "detail": "Tested a faint office copier, found it printing clearly, and followed up with the requester for more details.",
+    "problem": null
+   },
+   {
+    "headline": "Replaced a student's broken Chromebook",
+    "detail": "Swapped out a Chromebook with a faulty headphone jack and set up a replacement for pickup.",
+    "problem": null
+   },
+   {
+    "headline": "Fixed calendar edit access for a staff member",
+    "detail": "Found that a staff member could view two shared calendars but not add events, then copied the event and granted edit access.",
+    "problem": null
+   },
+   {
+    "headline": "Moved browser bookmarks into a managed profile",
+    "detail": "Consolidated a user's scattered browser profiles so their bookmarks sit in the one managed profile they actually use.",
+    "problem": null
+   },
+   {
+    "headline": "Restored a missing app on a shared iPad",
+    "detail": "Found an app stuck mid-install on a classroom iPad and re-pushed it through device management until it finished.",
+    "problem": null
+   },
    {
     "headline": "Added a staff member to Google Groups",
     "detail": "Confirmed the right group with the requester, then added the account to each one, including a chat space.",
@@ -117,21 +142,6 @@
    {
     "headline": "Troubleshot a projector that wouldn't power on",
     "detail": "Investigated a projector that beeped and would not fully start up for a staff member.",
-    "problem": null
-   },
-   {
-    "headline": "Replaced a staff member's aging laptop",
-    "detail": "Moved their files to a new Mac, fixed a sign-in loop after migration, and set them up with a handoff.",
-    "problem": null
-   },
-   {
-    "headline": "Flagged a low toner alert for a printer",
-    "detail": "Reviewed an automated supply alert for a color printer and confirmed the cartridge needed replacing.",
-    "problem": null
-   },
-   {
-    "headline": "Restored audio recording on a student laptop",
-    "detail": "Fixed a microphone problem on a student device so recordings worked again.",
     "problem": null
    }
   ]
@@ -360,14 +370,6 @@
    "h": "068cd7b97ca1",
    "t": "Add Hebrew keyboard to loaner Macs, U.S. default"
   },
-  "resolved:43342": "2026-12-04",
-  "inc:43342": {
-   "b": {
-    "headline": "Fixed a repeating sign-in prompt",
-    "detail": "Traced it to a session problem on our side and worked through a fix remotely for a staff member."
-   },
-   "v": 3
-  },
   "resolved:43476": "2026-12-15",
   "resolved:43437": "2026-12-15",
   "resolved:43393": "2026-12-15",
@@ -395,14 +397,6 @@
   "resolved:43357": "2026-12-09",
   "resolved:43430": "2026-12-09",
   "resolved:43348": "2026-12-09",
-  "resolved:43427": "2026-12-08",
-  "resolved:43428": "2026-12-08",
-  "resolved:43270": "2026-12-08",
-  "resolved:43423": "2026-12-08",
-  "resolved:43410": "2026-12-08",
-  "resolved:43422": "2026-12-08",
-  "resolved:43412": "2026-12-08",
-  "resolved:43416": "2026-12-08",
   "inc:43476": {
    "b": {
     "headline": "Retired a broken loaner laptop and swapped in a replacement",
@@ -680,6 +674,46 @@
   "resolved:43491": "2026-12-16",
   "inc:43491": {
    "b": null,
+   "v": 3
+  },
+  "resolved:43477": "2026-12-17",
+  "resolved:43499": "2026-12-17",
+  "resolved:43500": "2026-12-17",
+  "resolved:43498": "2026-12-17",
+  "resolved:43497": "2026-12-17",
+  "inc:43477": {
+   "b": {
+    "headline": "Diagnosed a faint printer on campus",
+    "detail": "Tested a faint office copier, found it printing clearly, and followed up with the requester for more details."
+   },
+   "v": 3
+  },
+  "inc:43499": {
+   "b": {
+    "headline": "Replaced a student's broken Chromebook",
+    "detail": "Swapped out a Chromebook with a faulty headphone jack and set up a replacement for pickup."
+   },
+   "v": 3
+  },
+  "inc:43500": {
+   "b": {
+    "headline": "Fixed calendar edit access for a staff member",
+    "detail": "Found that a staff member could view two shared calendars but not add events, then copied the event and granted edit access."
+   },
+   "v": 3
+  },
+  "inc:43498": {
+   "b": {
+    "headline": "Moved browser bookmarks into a managed profile",
+    "detail": "Consolidated a user's scattered browser profiles so their bookmarks sit in the one managed profile they actually use."
+   },
+   "v": 3
+  },
+  "inc:43497": {
+   "b": {
+    "headline": "Restored a missing app on a shared iPad",
+    "detail": "Found an app stuck mid-install on a classroom iPad and re-pushed it through device management until it finished."
+   },
    "v": 3
   }
  }
