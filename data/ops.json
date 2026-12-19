@@ -1,9 +1,24 @@
 {
- "updated": "2026-12-17T19:38-06:00",
+ "updated": "2026-12-18T19:29-06:00",
  "incidents": {
   "days": 7,
-  "count": 30,
+  "count": 26,
   "log": [
+   {
+    "headline": "Upgraded a staff member's laptop to a new model",
+    "detail": "Moved files and settings from an old laptop to a new one and set it up for pickup.",
+    "problem": null
+   },
+   {
+    "headline": "Helped a colleague get access for an integration test",
+    "detail": "Confirmed an existing admin role already included the integration permission needed for a Jamf testing project.",
+    "problem": null
+   },
+   {
+    "headline": "Worked through a printer supply alert",
+    "detail": "Looked into an automated alert about a shared printer running low on supplies.",
+    "problem": null
+   },
    {
     "headline": "Diagnosed a faint printer on campus",
     "detail": "Tested a faint office copier, found it printing clearly, and followed up with the requester for more details.",
@@ -113,45 +128,35 @@
     "headline": "Replaced a classroom projector with a new one",
     "detail": "Diagnosed a flickering projector image in a classroom and swapped in a new unit, then tested it with the room's streaming device.",
     "problem": null
-   },
-   {
-    "headline": "Restored a classroom projector after a failure",
-    "detail": "Got a projector working again and removed a temporary replacement from the room once the fix was confirmed.",
-    "problem": null
-   },
-   {
-    "headline": "Fixed a distorted projector image for a teacher",
-    "detail": "Adjusted the projected image in a classroom so it sat correctly on the screen again.",
-    "problem": null
-   },
-   {
-    "headline": "Restored sign-in screen on a school laptop",
-    "detail": "Found an outdated sign-in component after a system upgrade and reset the Mac's login setup remotely.",
-    "problem": null
-   },
-   {
-    "headline": "Replaced a low toner cartridge in a printer",
-    "detail": "Received an automated low-toner alert for a shared color printer and swapped in a new cyan cartridge.",
-    "problem": null
-   },
-   {
-    "headline": "Handled a printer supply request",
-    "detail": "Closed out a request from a teacher for printer toner.",
-    "problem": null
-   },
-   {
-    "headline": "Troubleshot a projector that wouldn't power on",
-    "detail": "Investigated a projector that beeped and would not fully start up for a staff member.",
-    "problem": null
    }
   ]
  },
  "problems": [],
  "changes": [
   {
+   "id": "CHG-27",
+   "title": "Disable Jamf print system reset policy",
+   "state": "in_progress",
+   "fixes": [],
+   "releases": [],
+   "incidents": 1,
+   "start": "2026-12-18",
+   "date": null
+  },
+  {
+   "id": "CHG-26",
+   "title": "Switch to Jamf's official provider from community",
+   "state": "planned",
+   "fixes": [],
+   "releases": [],
+   "incidents": 1,
+   "start": null,
+   "date": null
+  },
+  {
    "id": "CHG-23",
    "title": "Jamf: retire cart stay-awake policies",
-   "state": "in_progress",
+   "state": "planned",
    "fixes": [],
    "releases": [],
    "incidents": 0,
@@ -161,21 +166,11 @@
   {
    "id": "CHG-22",
    "title": "Jamf: retire NoMAD objects via Terraform",
-   "state": "in_progress",
+   "state": "planned",
    "fixes": [],
    "releases": [],
    "incidents": 1,
    "start": "2026-12-14",
-   "date": null
-  },
-  {
-   "id": "CHG-12",
-   "title": "Stop recurring Chromebook bulk assignment",
-   "state": "in_progress",
-   "fixes": [],
-   "releases": [],
-   "incidents": 0,
-   "start": "2026-11-23",
    "date": null
   },
   {
@@ -196,6 +191,16 @@
    "releases": [],
    "incidents": 0,
    "start": "2026-12-07",
+   "date": null
+  },
+  {
+   "id": "CHG-12",
+   "title": "Stop recurring Chromebook bulk assignment",
+   "state": "planned",
+   "fixes": [],
+   "releases": [],
+   "incidents": 0,
+   "start": "2026-11-23",
    "date": null
   },
   {
@@ -271,6 +276,30 @@
    "incidents": 1,
    "start": "2026-12-08",
    "date": "2026-12-09"
+  },
+  {
+   "id": "CHG-25",
+   "title": "Jamf: disable student laptop permissions policy",
+   "state": "completed",
+   "fixes": [],
+   "releases": [
+    "REL-2"
+   ],
+   "incidents": 0,
+   "start": "2026-12-18",
+   "date": "2026-12-18"
+  },
+  {
+   "id": "CHG-24",
+   "title": "Jamf: move Orange loaners to Spares/Loaners department",
+   "state": "completed",
+   "fixes": [],
+   "releases": [
+    "REL-2"
+   ],
+   "incidents": 0,
+   "start": "2026-12-18",
+   "date": "2026-12-18"
   }
  ],
  "releases": [
@@ -290,10 +319,12 @@
     "CHG-3",
     "CHG-7",
     "CHG-8",
-    "CHG-9"
+    "CHG-9",
+    "CHG-24",
+    "CHG-25"
    ],
-   "changes_done": 1,
-   "changes_total": 4
+   "changes_done": 3,
+   "changes_total": 6
   }
  ],
  "solutions": [],
@@ -389,14 +420,6 @@
   "resolved:43455": "2026-12-10",
   "resolved:43441": "2026-12-10",
   "resolved:43444": "2026-12-10",
-  "resolved:43439": "2026-12-09",
-  "resolved:43434": "2026-12-09",
-  "resolved:43433": "2026-12-09",
-  "resolved:43387": "2026-12-09",
-  "resolved:43418": "2026-12-09",
-  "resolved:43357": "2026-12-09",
-  "resolved:43430": "2026-12-09",
-  "resolved:43348": "2026-12-09",
   "inc:43476": {
    "b": {
     "headline": "Retired a broken loaner laptop and swapped in a replacement",
@@ -531,62 +554,6 @@
    "b": null,
    "v": 3
   },
-  "inc:43439": {
-   "b": {
-    "headline": "Responded to a printer supply alert",
-    "detail": "Followed up on an automated alert that a shared printer was running low on toner."
-   },
-   "v": 3
-  },
-  "inc:43434": {
-   "b": {
-    "headline": "Fixed a slow laptop caused by low storage",
-    "detail": "Found that a laptop was running low on memory and storage, cleared temporary files remotely, and guided the user through freeing space."
-   },
-   "v": 3
-  },
-  "inc:43433": {
-   "b": {
-    "headline": "Repaired a broken device management link",
-    "detail": "Reset a Mac remotely to fix a broken management connection so it could re-enroll."
-   },
-   "v": 3
-  },
-  "inc:43387": {
-   "b": {
-    "headline": "Swapped a teacher's old laptop for a new one",
-    "detail": "Set up a replacement laptop, moved the files over, and confirmed the swap with a staff member."
-   },
-   "v": 3
-  },
-  "inc:43418": {
-   "b": {
-    "headline": "Replaced a damaged staff laptop after a spill",
-    "detail": "Swapped a staff member's water-damaged laptop for a loaner device while the original was repaired."
-   },
-   "v": 3
-  },
-  "inc:43357": {
-   "b": {
-    "headline": "Tracked a loaner laptop from issue to return",
-    "detail": "Managed a loaner device for a staff member, followed up on its return, and closed out the request once it came back."
-   },
-   "v": 3
-  },
-  "inc:43430": {
-   "b": {
-    "headline": "Set up a microphone for a school event",
-    "detail": "Arranged and tested a microphone in an auditorium ahead of a planning session for an event."
-   },
-   "v": 3
-  },
-  "inc:43348": {
-   "b": {
-    "headline": "Followed up on a returned loaner laptop",
-    "detail": "Followed up with a staff member on a loaner laptop and confirmed it had been returned."
-   },
-   "v": 3
-  },
   "change:22": {
    "h": "d8c6d03193ff",
    "t": "Jamf: retire NoMAD objects via Terraform"
@@ -715,6 +682,46 @@
     "detail": "Found an app stuck mid-install on a classroom iPad and re-pushed it through device management until it finished."
    },
    "v": 3
+  },
+  "resolved:43506": "2026-12-18",
+  "resolved:43488": "2026-12-18",
+  "resolved:43505": "2026-12-18",
+  "inc:43506": {
+   "b": {
+    "headline": "Upgraded a staff member's laptop to a new model",
+    "detail": "Moved files and settings from an old laptop to a new one and set it up for pickup."
+   },
+   "v": 3
+  },
+  "inc:43488": {
+   "b": {
+    "headline": "Helped a colleague get access for an integration test",
+    "detail": "Confirmed an existing admin role already included the integration permission needed for a Jamf testing project."
+   },
+   "v": 3
+  },
+  "inc:43505": {
+   "b": {
+    "headline": "Worked through a printer supply alert",
+    "detail": "Looked into an automated alert about a shared printer running low on supplies."
+   },
+   "v": 3
+  },
+  "change:27": {
+   "h": "10f7b357cff2",
+   "t": "Disable Jamf print system reset policy"
+  },
+  "change:26": {
+   "h": "65b72c0e1030",
+   "t": "Switch to Jamf's official provider from community"
+  },
+  "change:25": {
+   "h": "bd5df8f93041",
+   "t": "Jamf: disable student laptop permissions policy"
+  },
+  "change:24": {
+   "h": "1b202a36b332",
+   "t": "Jamf: move Orange loaners to Spares/Loaners department"
   }
  }
 }
